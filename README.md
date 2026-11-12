@@ -258,6 +258,51 @@ The match was replayed independently and reviewed against the paper's text. The 
 
 **Reading it.** A reproduced column shows that the published numbers equal a generator's output. It does not show how they got there. There can be innocent explanations, such as a placeholder table left in by mistake, a disclosed simulation we missed, or undisclosed anonymisation. The sections above state what the paper says about the values and what is still unexplained.
 
+<!-- rngdetect-kit:start -->
+## Generator details
+
+Every block the `rngdetect` screen matched in this paper, with the call that regenerates it.
+`rngdetect_replay_kit/` replays each block in a fresh session and checks it cell by cell against the
+published values (`published_values.csv` gives each value's sheet and cell). The kit is
+written automatically from the screen's fits and covers only those blocks; the sections above
+cover the rest of the reproduction.
+
+| block | where | Python (NumPy) | MATLAB / R | stream positions | values reproduced |
+|---|---|---|---|---|---|
+| F1B1 | Table 2, column 'TSS (°Brix)' | `np.random.seed(42)`, then `10.4 + 7.4 * np.random.random_sample(50)` | `rng(42)`, then `10.4 + 7.4 * rand(50, 1)` | 0–49 | 50 of 50 |
+| F1B2 | Table 2, column 'Titratable Acidity (%)' | `np.random.seed(42)`, then `0.86 + 1.62 * np.random.random_sample(100)` | `rng(42)`, then `0.86 + 1.62 * rand(100, 1)` | 50–99 | 50 of 50 |
+| F1B3 | Table 2, column 'pH' | `np.random.seed(42)`, then `2.78 + 1.37 * np.random.random_sample(150)` | `rng(42)`, then `2.78 + 1.37 * rand(150, 1)` | 100–149 | 50 of 50 |
+| F1B4 | Table 2, column 'Total Sugars (%)' | `np.random.seed(42)`, then `6.9 + 7.8 * np.random.random_sample(200)` | `rng(42)`, then `6.9 + 7.8 * rand(200, 1)` | 150–199 | 50 of 50 |
+| F1B5 | Table 2, column 'Reducing Sugars (%)' | `np.random.seed(42)`, then `3.1 + 6.3 * np.random.random_sample(250)` | `rng(42)`, then `3.1 + 6.3 * rand(250, 1)` | 200–249 | 50 of 50 |
+| F1B6 | Table 2, column 'Non-reducing Sugars (%)' | `np.random.seed(42)`, then `2.2 + 4.3 * np.random.random_sample(300)` | `rng(42)`, then `2.2 + 4.3 * rand(300, 1)` | 250–299 | 50 of 50 |
+| F1B7 | Table 2, column 'Crude Fiber (%)' | `np.random.seed(42)`, then `6.1 + 5.4 * np.random.random_sample(350)` | `rng(42)`, then `6.1 + 5.4 * rand(350, 1)` | 300–349 | 50 of 50 |
+| F2B1 | Table 3, column 'Total Phenolics (mg GAE/100 g)' | `np.random.seed(42)`, then `88.3 + 187.3 * np.random.random_sample(50)` | `rng(42)`, then `88.3 + 187.3 * rand(50, 1)` | 0–49 | 50 of 50 |
+| F2B2 | Table 3, column 'Flavonoids (mg QE/100 g)' | `np.random.seed(42)`, then `19.7 + 62.7 * np.random.random_sample(100)` | `rng(42)`, then `19.7 + 62.7 * rand(100, 1)` | 50–99 | 50 of 50 |
+| F2B3 | Table 3, column 'Anthocyanins (mg C3G/100 g)' | `np.random.seed(42)`, then `11.2 + 24.9 * np.random.random_sample(150)` | `rng(42)`, then `11.2 + 24.9 * rand(150, 1)` | 100–149 | 50 of 50 |
+| F2B4 | Table 3, column 'Ascorbic Acid (mg/100 g)' | `np.random.seed(42)`, then `7.4 + 14.7 * np.random.random_sample(200)` | `rng(42)`, then `7.4 + 14.7 * rand(200, 1)` | 150–199 | 50 of 50 |
+| F2B5 | Table 3, column 'Antioxidant Activity (%)' | `np.random.seed(42)`, then `41.3 + 38.5 * np.random.random_sample(250)` | `rng(42)`, then `41.3 + 38.5 * rand(250, 1)` | 200–249 | 50 of 50 |
+| F2B6 | Table 3, column 'Crude Protein (%)' | `np.random.seed(42)`, then `4.9 + 5.4 * np.random.random_sample(300)` | `rng(42)`, then `4.9 + 5.4 * rand(300, 1)` | 273–299 | 27 of 27 |
+| F2B7 | Table 3, column 'Crude Protein (%)' | `np.random.seed(42)`, then `4.9 + 5.4 * np.random.random_sample(272)` | `rng(42)`, then `4.9 + 5.4 * rand(272, 1)` | 250–271 | 22 of 22 |
+| F3B1 | Table 4, column 'Calcium (mg/100g)' | `np.random.seed(42)`, then `154.7 + 53.3 * np.random.random_sample(50)` | `rng(42)`, then `154.7 + 53.3 * rand(50, 1)` | 0–49 | 50 of 50 |
+| F3B2 | Table 4, column 'Potassium (mg/100 g)' | `np.random.seed(42)`, then `611.5 + 180.5 * np.random.random_sample(100)` | `rng(42)`, then `611.5 + 180.5 * rand(100, 1)` | 50–99 | 50 of 50 |
+| F3B3 | Table 4, column 'Magnesium (mg/100 g)' | `np.random.seed(42)`, then `97.6 + 34.4 * np.random.random_sample(150)` | `rng(42)`, then `97.6 + 34.4 * rand(150, 1)` | 100–149 | 50 of 50 |
+| F3B4 | Table 4, column 'Sodium (mg/100 g)' | `np.random.seed(42)`, then `18.5 + 4.2 * np.random.random_sample(200)` | `rng(42)`, then `18.5 + 4.2 * rand(200, 1)` | 150–199 | 50 of 50 |
+| F3B5 | Table 4, column 'Phosphorus (mg/100 g)' | `np.random.seed(42)`, then `122.1 + 45.9 * np.random.random_sample(250)` | `rng(42)`, then `122.1 + 45.9 * rand(250, 1)` | 200–249 | 50 of 50 |
+| F3B6 | Table 4, column 'Iron (mg/100g)' | `np.random.seed(42)`, then `7.4 + 3.1 * np.random.random_sample(300)` | `rng(42)`, then `7.4 + 3.1 * rand(300, 1)` | 250–299 | 50 of 50 |
+| F3B7 | Table 4, column 'Zinc (mg/100g)' | `np.random.seed(42)`, then `3.6 + 0.7 * np.random.random_sample(350)` | `rng(42)`, then `3.6 + 0.7 * rand(350, 1)` | 300–349 | 50 of 50 |
+| F3B8 | Table 4, column 'Copper (mg/100g)' | `np.random.seed(42)`, then `0.7 + 0.5 * np.random.random_sample(400)` | `rng(42)`, then `0.7 + 0.5 * rand(400, 1)` | 350–399 | 50 of 50 |
+| F3B9 | Table 4, column 'Manganese (mg/100g)' | `np.random.seed(42)`, then `0.3 + 0.8 * np.random.random_sample(450)` | `rng(42)`, then `0.3 + 0.8 * rand(450, 1)` | 400–449 | 50 of 50 |
+
+- **Stream positions** are 0-based draws after seeding. A block starting at position *k* takes
+  the values that follow the first *k* draws; the code draws through the block's last position
+  and keeps the block's slice (see `replay.py`).
+- **Consecutive blocks.** Blocks under one seed whose positions follow on from each other are
+  consistent with one run of the generator drawing them in order.
+- **MATLAB.** `rng(seed); rand` gives the same stream as NumPy's `RandomState(seed).random_sample`;
+  `rng('default')` is seed 5489. `replay.m` runs in MATLAB and in GNU Octave (Octave loads the
+  MT19937 state file).
+<!-- rngdetect-kit:end -->
+
 ## Files
 
 | File | Description |
@@ -271,6 +316,7 @@ The match was replayed independently and reviewed against the paper's text. The 
 | `checks.py` | Self-contained consistency checks on cross-table correlations, the non-reducing sugars formula, Figures 2–10 vs. Tables 2–4, SD formatting patterns, and Table 1 elevations |
 | `compare.csv` | Cell-by-cell comparison (`table,row,Genotype,column,published,generated,diff`) written by `replay.py` |
 | `requirements.txt` | Python dependencies (`numpy`, `scipy`) |
+| `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.m` (MATLAB/Octave), and the `compare.csv` they write |
 
 ## Run
 
@@ -279,6 +325,7 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 Rscript replay.R
+cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding). "This work was supported by the Deanship of Scientific Research, Vice Presidency for Graduate Studies and Scientific Research, King Faisal University, Saudi Arabia [Grant No. KFU261228]."
