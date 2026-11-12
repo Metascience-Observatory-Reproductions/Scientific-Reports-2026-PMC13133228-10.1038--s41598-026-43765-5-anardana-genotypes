@@ -1,0 +1,1101 @@
+table,row,Genotype,column,published,generated,diff
+Table 2,1,Ramban-G1,TSS (°Brix),13.2,13.171596879470483,2.84e-02
+Table 2,2,Ramban-G2,TSS (°Brix),17.4,17.43528586743338,-3.53e-02
+Table 2,3,Ramban-G3,TSS (°Brix),15.8,15.816755169404399,-1.68e-02
+Table 2,4,Ramban-G4,TSS (°Brix),14.8,14.830072783058071,-3.01e-02
+Table 2,5,Ramban-G5,TSS (°Brix),11.6,11.55453793927403,4.55e-02
+Table 2,6,Ramban-G6,TSS (°Brix),11.6,11.5543594504879,4.56e-02
+Table 2,7,Ramban-G7,TSS (°Brix),10.8,10.829818730044677,-2.98e-02
+Table 2,8,Ramban-G8,TSS (°Brix),16.8,16.80970347873452,-9.70e-03
+Table 2,9,Ramban-G9,TSS (°Brix),14.8,14.848251086899745,-4.83e-02
+Table 2,10,Ramban-G10,TSS (°Brix),15.6,15.639737075690737,-3.97e-02
+Table 2,11,Ramban-G11,TSS (°Brix),10.6,10.552325257788938,4.77e-02
+Table 2,12,Ramban-G12,TSS (°Brix),17.6,17.57733290599876,2.27e-02
+Table 2,13,Ramban-G13,TSS (°Brix),16.6,16.560075541923123,3.99e-02
+Table 2,14,Ramban-G14,TSS (°Brix),12,11.971309419019244,2.87e-02
+Table 2,15,Ramban-G15,TSS (°Brix),11.7,11.745504757332546,-4.55e-02
+Table 2,16,Ramban-G16,TSS (°Brix),11.8,11.75719337291541,4.28e-02
+Table 2,17,Ramban-G17,TSS (°Brix),12.7,12.65139259790058,4.86e-02
+Table 2,18,Ramban-G18,TSS (°Brix),14.3,14.28319759407856,1.68e-02
+Table 2,19,Ramban-G19,TSS (°Brix),13.6,13.596393137951658,3.61e-03
+Table 2,20,Ramban-G20,TSS (°Brix),12.6,12.555095637465511,4.49e-02
+Table 2,21,Poonch-G1,TSS (°Brix),14.9,14.92771142094561,-2.77e-02
+Table 2,22,Poonch-G2,TSS (°Brix),11.4,11.43225456882511,-3.23e-02
+Table 2,23,Poonch-G3,TSS (°Brix),12.6,12.561870399160615,3.81e-02
+Table 2,24,Poonch-G4,TSS (°Brix),13.1,13.111077640373319,-1.11e-02
+Table 2,25,Poonch-G5,TSS (°Brix),13.8,13.774917883206067,2.51e-02
+Table 2,26,Poonch-G6,TSS (°Brix),16.2,16.210302114308302,-1.03e-02
+Table 2,27,Poonch-G7,TSS (°Brix),11.9,11.877585987971862,2.24e-02
+Table 2,28,Poonch-G8,TSS (°Brix),14.2,14.205334844260726,-5.33e-03
+Table 2,29,Poonch-G9,TSS (°Brix),14.8,14.783867809579114,1.61e-02
+Table 2,30,Poonch-G10,TSS (°Brix),10.7,10.743733054127983,-4.37e-02
+Table 2,31,Poonch-G11,TSS (°Brix),14.9,14.895831904070644,4.17e-03
+Table 2,32,Poonch-G12,TSS (°Brix),11.7,11.661878515285958,3.81e-02
+Table 2,33,Poonch-G13,TSS (°Brix),10.9,10.881381788091069,1.86e-02
+Table 2,34,Poonch-G14,TSS (°Brix),17.4,17.421752975674668,-2.18e-02
+Table 2,35,Poonch-G15,TSS (°Brix),17.5,17.54567704475174,-4.57e-02
+Table 2,36,Rajouri-G1,TSS (°Brix),16.4,16.382140376061813,1.79e-02
+Table 2,37,Rajouri-G2,TSS (°Brix),12.7,12.654141891882944,4.59e-02
+Table 2,38,Rajouri-G3,TSS (°Brix),11.1,11.12277364364724,-2.28e-02
+Table 2,39,Rajouri-G4,TSS (°Brix),15.5,15.463324396189961,3.67e-02
+Table 2,40,Rajouri-G5,TSS (°Brix),13.7,13.65712845367305,4.29e-02
+Table 2,41,Rajouri-G6,TSS (°Brix),11.3,11.303082937851364,-3.08e-03
+Table 2,42,Rajouri-G7,TSS (°Brix),14.1,14.0643091348234,3.57e-02
+Table 2,43,Rajouri-G8,TSS (°Brix),10.7,10.654475056252616,4.55e-02
+Table 2,44,Rajouri-G9,TSS (°Brix),17.1,17.128970975382988,-2.90e-02
+Table 2,45,Rajouri-G10,TSS (°Brix),12.3,12.314971863840125,-1.50e-02
+Table 2,46,Rajouri-G11,TSS (°Brix),15.3,15.302664904219467,-2.66e-03
+Table 2,47,Rajouri-G12,TSS (°Brix),12.7,12.706661963061642,-6.66e-03
+Table 2,48,Rajouri-G13,TSS (°Brix),14.2,14.248503356715801,-4.85e-02
+Table 2,49,Rajouri-G14,TSS (°Brix),14.4,14.44565606714027,-4.57e-02
+Table 2,50,Rajouri-G15,TSS (°Brix),11.8,11.7679229708889,3.21e-02
+Table 2,1,Ramban-G1,Titratable Acidity (%),2.43,2.430727096978585,-7.27e-04
+Table 2,2,Ramban-G2,Titratable Acidity (%),2.12,2.1157151738450057,4.28e-03
+Table 2,3,Ramban-G3,Titratable Acidity (%),2.38,2.3819882853339864,-1.99e-03
+Table 2,4,Ramban-G4,Titratable Acidity (%),2.31,2.309620307692791,3.80e-04
+Table 2,5,Ramban-G5,Titratable Acidity (%),1.83,1.828597965673958,1.40e-03
+Table 2,6,Ramban-G6,Titratable Acidity (%),2.35,2.3534362607374493,-3.44e-03
+Table 2,7,Ramban-G7,Titratable Acidity (%),1,1.0033578533241096,-3.36e-03
+Table 2,8,Ramban-G8,Titratable Acidity (%),1.18,1.1774922371190153,2.51e-03
+Table 2,9,Ramban-G9,Titratable Acidity (%),0.93,0.9332682080350716,-3.27e-03
+Table 2,10,Ramban-G10,Titratable Acidity (%),1.39,1.3870351358364883,2.96e-03
+Table 2,11,Ramban-G11,Titratable Acidity (%),1.49,1.4896572092969609,3.43e-04
+Table 2,12,Ramban-G12,Titratable Acidity (%),1.3,1.2995854314737114,4.15e-04
+Table 2,13,Ramban-G13,Titratable Acidity (%),2.2,2.2025547648261257,-2.55e-03
+Table 2,14,Ramban-G14,Titratable Acidity (%),1.44,1.4379403892436147,2.06e-03
+Table 2,15,Ramban-G15,Titratable Acidity (%),1.32,1.3151139056935568,4.89e-03
+Table 2,16,Ramban-G16,Titratable Acidity (%),1.74,1.7391676547163626,8.32e-04
+Table 2,17,Ramban-G17,Titratable Acidity (%),1.09,1.0882972444591155,1.70e-03
+Table 2,18,Ramban-G18,Titratable Acidity (%),2.16,2.1595591088215444,4.41e-04
+Table 2,19,Ramban-G19,Titratable Acidity (%),0.98,0.9807720427612288,-7.72e-04
+Table 2,20,Ramban-G20,Titratable Acidity (%),2.46,2.458756837292838,1.24e-03
+Table 2,21,Poonch-G1,Titratable Acidity (%),2.11,2.1110365262605852,-1.04e-03
+Table 2,22,Poonch-G2,Titratable Acidity (%),1.18,1.1819194040853593,-1.92e-03
+Table 2,23,Poonch-G3,Titratable Acidity (%),0.87,0.8689458297402358,1.05e-03
+Table 2,24,Poonch-G4,Titratable Acidity (%),2.18,2.1810475140968313,-1.05e-03
+Table 2,25,Poonch-G5,Titratable Acidity (%),2.01,2.0051088970331397,4.89e-03
+Table 2,26,Poonch-G6,Titratable Acidity (%),2.04,2.0409916122263994,-9.92e-04
+Table 2,27,Poonch-G7,Titratable Acidity (%),2.11,2.1094579616312323,5.42e-04
+Table 2,28,Poonch-G8,Titratable Acidity (%),0.98,0.9799523358092264,4.77e-05
+Table 2,29,Poonch-G9,Titratable Acidity (%),1.44,1.4407144802417218,-7.14e-04
+Table 2,30,Poonch-G10,Titratable Acidity (%),1.05,1.0477078764307102,2.29e-03
+Table 2,31,Poonch-G11,Titratable Acidity (%),2.26,2.2582275499184616,1.77e-03
+Table 2,32,Poonch-G12,Titratable Acidity (%),1.87,1.869742965460644,2.57e-04
+Table 2,33,Poonch-G13,Titratable Acidity (%),1.4,1.3960548002612918,3.95e-03
+Table 2,34,Poonch-G14,Titratable Acidity (%),0.96,0.9629645274633583,-2.96e-03
+Table 2,35,Poonch-G15,Titratable Acidity (%),1.36,1.3637913611793728,-3.79e-03
+Table 2,36,Rajouri-G1,Titratable Acidity (%),1.39,1.38679698168333,3.20e-03
+Table 2,37,Rajouri-G2,Titratable Acidity (%),2.04,2.0419620089076638,-1.96e-03
+Table 2,38,Rajouri-G3,Titratable Acidity (%),1.89,1.8928431035954452,-2.84e-03
+Table 2,39,Rajouri-G4,Titratable Acidity (%),2.3,2.297284642973649,2.72e-03
+Table 2,40,Rajouri-G5,Titratable Acidity (%),1.62,1.624988178762358,-4.99e-03
+Table 2,41,Rajouri-G6,Titratable Acidity (%),1.05,1.0537426784200488,-3.74e-03
+Table 2,42,Rajouri-G7,Titratable Acidity (%),2.02,2.015456555301252,4.54e-03
+Table 2,43,Rajouri-G8,Titratable Acidity (%),2.09,2.092471778759374,-2.47e-03
+Table 2,44,Rajouri-G9,Titratable Acidity (%),1.77,1.769269060062584,7.31e-04
+Table 2,45,Rajouri-G10,Titratable Acidity (%),2.11,2.1089668315263888,1.03e-03
+Table 2,46,Rajouri-G11,Titratable Acidity (%),1.66,1.659948866110313,5.11e-05
+Table 2,47,Rajouri-G12,Titratable Acidity (%),1.71,1.7068271835988305,3.17e-03
+Table 2,48,Rajouri-G13,Titratable Acidity (%),1.55,1.5526164497408503,-2.62e-03
+Table 2,49,Rajouri-G14,Titratable Acidity (%),0.9,0.9011789853254342,-1.18e-03
+Table 2,50,Rajouri-G15,Titratable Acidity (%),1.03,1.0347841117291532,-4.78e-03
+Table 2,1,Ramban-G1,pH,2.82,2.8230579843908257,-3.06e-03
+Table 2,2,Ramban-G2,pH,3.65,3.6518822634313794,-1.88e-03
+Table 2,3,Ramban-G3,pH,3.21,3.2106676940745675,-6.68e-04
+Table 2,4,Ramban-G4,pH,3.48,3.476741846895643,3.26e-03
+Table 2,5,Ramban-G5,pH,4.02,4.023366069278747,-3.37e-03
+Table 2,6,Ramban-G6,pH,3.12,3.1215303539339585,-1.53e-03
+Table 2,7,Ramban-G7,pH,3.34,3.3422246045588127,-2.22e-03
+Table 2,8,Ramban-G8,pH,3.82,3.815105059803977,4.89e-03
+Table 2,9,Ramban-G9,pH,3.09,3.0934534867235226,-3.45e-03
+Table 2,10,Ramban-G10,pH,2.89,2.885462476465446,4.54e-03
+Table 2,11,Ramban-G11,pH,3.18,3.1769594904918623,3.04e-03
+Table 2,12,Ramban-G12,pH,3,3.000873163537986,-8.73e-04
+Table 2,13,Ramban-G13,pH,4.05,4.053685783709326,-3.69e-03
+Table 2,14,Ramban-G14,pH,3.89,3.8871249200032514,2.88e-03
+Table 2,15,Ramban-G15,pH,3.65,3.6477631464192806,2.24e-03
+Table 2,16,Ramban-G16,pH,3.97,3.9739010085571733,-3.90e-03
+Table 2,17,Ramban-G17,pH,3.88,3.8810307453517874,-1.03e-03
+Table 2,18,Ramban-G18,pH,3.04,3.035600980673869,4.40e-03
+Table 2,19,Ramban-G19,pH,4,4.00280582793127,-2.81e-03
+Table 2,20,Ramban-G20,pH,3.52,3.5188988714244416,1.10e-03
+Table 2,21,Poonch-G1,pH,3.89,3.8861930125747657,3.81e-03
+Table 2,22,Poonch-G2,pH,4.01,4.007645080895186,2.35e-03
+Table 2,23,Poonch-G3,pH,3.22,3.2156647607114532,4.34e-03
+Table 2,24,Poonch-G4,pH,2.93,2.930771136602917,-7.71e-04
+Table 2,25,Poonch-G5,pH,3.09,3.09227117268246,-2.27e-03
+Table 2,26,Poonch-G6,pH,3.37,3.365137670417971,4.86e-03
+Table 2,27,Poonch-G7,pH,3.9,3.900680229313816,-6.80e-04
+Table 2,28,Poonch-G8,pH,3.96,3.959200899061191,7.99e-04
+Table 2,29,Poonch-G9,pH,2.79,2.7895244188277313,4.76e-04
+Table 2,30,Poonch-G10,pH,3.48,3.479723804531265,2.76e-04
+Table 2,31,Poonch-G11,pH,3.35,3.3518530743138273,-1.85e-03
+Table 2,32,Poonch-G12,pH,3.08,3.0842877003449005,-4.29e-03
+Table 2,33,Poonch-G13,pH,2.94,2.9442155532471452,-4.22e-03
+Table 2,34,Poonch-G14,pH,3.24,3.2425327848229704,-2.53e-03
+Table 2,35,Poonch-G15,pH,4.07,4.071786294360152,-1.79e-03
+Table 2,36,Rajouri-G1,pH,3.22,3.2227880168684346,-2.79e-03
+Table 2,37,Rajouri-G2,pH,3.49,3.4907431517884118,-7.43e-04
+Table 2,38,Rajouri-G3,pH,3.74,3.743135973686394,-3.14e-03
+Table 2,39,Rajouri-G4,pH,3.28,3.2781725552596326,1.83e-03
+Table 2,40,Rajouri-G5,pH,4.11,4.111341453327716,-1.34e-03
+Table 2,41,Rajouri-G6,pH,4.1,4.0985527940706925,1.45e-03
+Table 2,42,Rajouri-G7,pH,3.12,3.124941745280749,-4.94e-03
+Table 2,43,Rajouri-G8,pH,3.46,3.4612304530725684,-1.23e-03
+Table 2,44,Rajouri-G9,pH,3.19,3.1922032844489743,-2.20e-03
+Table 2,45,Rajouri-G10,pH,3.17,3.1702314772971305,-2.31e-04
+Table 2,46,Rajouri-G11,pH,2.83,2.83053511787571,-5.35e-04
+Table 2,47,Rajouri-G12,pH,3.62,3.6151031375524587,4.90e-03
+Table 2,48,Rajouri-G13,pH,3.47,3.46867026182354,1.33e-03
+Table 2,49,Rajouri-G14,pH,2.85,2.850525889212485,-5.26e-04
+Table 2,50,Rajouri-G15,pH,3.16,3.1617456560041575,-1.75e-03
+Table 2,1,Ramban-G1,Total Sugars (%),14,13.984473910539897,1.55e-02
+Table 2,2,Ramban-G2,Total Sugars (%),8.8,8.768582747202386,3.14e-02
+Table 2,3,Ramban-G3,Total Sugars (%),8,8.03018000231154,-3.02e-02
+Table 2,4,Ramban-G4,Total Sugars (%),10.7,10.717731530164992,-1.77e-02
+Table 2,5,Ramban-G5,Total Sugars (%),14.6,14.588073542062684,1.19e-02
+Table 2,6,Ramban-G6,Total Sugars (%),8.8,8.788031117789703,1.20e-02
+Table 2,7,Ramban-G7,Total Sugars (%),12.1,12.142657269765852,-4.27e-02
+Table 2,8,Ramban-G8,Total Sugars (%),12.8,12.840632999563997,-4.06e-02
+Table 2,9,Ramban-G9,Total Sugars (%),8.8,8.753572843140718,4.64e-02
+Table 2,10,Ramban-G10,Total Sugars (%),12.6,12.580087519172505,1.99e-02
+Table 2,11,Ramban-G11,Total Sugars (%),9.8,9.768708435210176,3.13e-02
+Table 2,12,Ramban-G12,Total Sugars (%),11.8,11.83198547862992,-3.20e-02
+Table 2,13,Ramban-G13,Total Sugars (%),11.8,11.84153174393498,-4.15e-02
+Table 2,14,Ramban-G14,Total Sugars (%),11.1,11.079042535783117,2.10e-02
+Table 2,15,Ramban-G15,Total Sugars (%),7.6,7.604260206424385,-4.26e-03
+Table 2,16,Ramban-G16,Total Sugars (%),13.4,13.415359465596055,-1.54e-02
+Table 2,17,Ramban-G17,Total Sugars (%),9.4,9.40208450677954,-2.08e-03
+Table 2,18,Ramban-G18,Total Sugars (%),8.4,8.354844381118863,4.52e-02
+Table 2,19,Ramban-G19,Total Sugars (%),7.2,7.218046104127159,-1.80e-02
+Table 2,20,Ramban-G20,Total Sugars (%),11.5,11.508964956868287,-8.96e-03
+Table 2,21,Poonch-G1,Total Sugars (%),12.2,12.185002022369803,1.50e-02
+Table 2,22,Poonch-G2,Total Sugars (%),7,7.029385065637278,-2.94e-02
+Table 2,23,Poonch-G3,Total Sugars (%),10.9,10.894325854734392,5.67e-03
+Table 2,24,Poonch-G4,Total Sugars (%),8.7,8.666667046543916,3.33e-02
+Table 2,25,Poonch-G5,Total Sugars (%),11.9,11.932347765193708,-3.23e-02
+Table 2,26,Poonch-G6,Total Sugars (%),8.3,8.260058146238933,3.99e-02
+Table 2,27,Poonch-G7,Total Sugars (%),12.3,12.289314357199235,1.07e-02
+Table 2,28,Poonch-G8,Total Sugars (%),9.9,9.916535701144191,-1.65e-02
+Table 2,29,Poonch-G9,Total Sugars (%),14.2,14.206493912146529,-6.49e-03
+Table 2,30,Poonch-G10,Total Sugars (%),8,7.9726633643387474,2.73e-02
+Table 2,31,Poonch-G11,Total Sugars (%),9.6,9.560317538192017,3.97e-02
+Table 2,32,Poonch-G12,Total Sugars (%),7.8,7.785093465676595,1.49e-02
+Table 2,33,Poonch-G13,Total Sugars (%),14.1,14.112610222572789,-1.26e-02
+Table 2,34,Poonch-G14,Total Sugars (%),13.7,13.743246956371651,-4.32e-02
+Table 2,35,Poonch-G15,Total Sugars (%),8.9,8.911944696178214,-1.19e-02
+Table 2,36,Rajouri-G1,Total Sugars (%),12,12.047875559066597,-4.79e-02
+Table 2,37,Rajouri-G2,Total Sugars (%),13.3,13.274333161569484,2.57e-02
+Table 2,38,Rajouri-G3,Total Sugars (%),11.2,11.230566330475806,-3.06e-02
+Table 2,39,Rajouri-G4,Total Sugars (%),11,11.03127451117685,-3.13e-02
+Table 2,40,Rajouri-G5,Total Sugars (%),8.8,8.786447869023522,1.36e-02
+Table 2,41,Rajouri-G6,Total Sugars (%),7.6,7.626201588886014,-2.62e-02
+Table 2,42,Rajouri-G7,Total Sugars (%),13.9,13.898282912035949,1.72e-03
+Table 2,43,Rajouri-G8,Total Sugars (%),13.9,13.923260845873976,-2.33e-02
+Table 2,44,Rajouri-G9,Total Sugars (%),11.8,11.83819136673149,-3.82e-02
+Table 2,45,Rajouri-G10,Total Sugars (%),9.5,9.544432370179866,-4.44e-02
+Table 2,46,Rajouri-G11,Total Sugars (%),9.6,9.623834681978755,-2.38e-02
+Table 2,47,Rajouri-G12,Total Sugars (%),12.6,12.562454295187866,3.75e-02
+Table 2,48,Rajouri-G13,Total Sugars (%),13.9,13.8974600276301,2.54e-03
+Table 2,49,Rajouri-G14,Total Sugars (%),13.8,13.819274109267916,-1.93e-02
+Table 2,50,Rajouri-G15,Total Sugars (%),13,12.983029257689466,1.70e-02
+Table 2,1,Ramban-G1,Reducing Sugars (%),7.1,7.144799370772013,-4.48e-02
+Table 2,2,Ramban-G2,Reducing Sugars (%),3.6,3.630081779468808,-3.01e-02
+Table 2,3,Ramban-G3,Reducing Sugars (%),4.1,4.118260898796067,-1.83e-02
+Table 2,4,Ramban-G4,Reducing Sugars (%),8.8,8.7608913877206,3.91e-02
+Table 2,5,Ramban-G5,Reducing Sugars (%),6.9,6.920503075855417,-2.05e-02
+Table 2,6,Ramban-G6,Reducing Sugars (%),3.2,3.157941425184767,4.21e-02
+Table 2,7,Ramban-G7,Reducing Sugars (%),3.7,3.7392707200560027,-3.93e-02
+Table 2,8,Ramban-G8,Reducing Sugars (%),7.3,7.280061145380753,1.99e-02
+Table 2,9,Ramban-G9,Reducing Sugars (%),3.1,3.1318879782311777,-3.19e-02
+Table 2,10,Ramban-G10,Reducing Sugars (%),4.1,4.113090723930242,-1.31e-02
+Table 2,11,Ramban-G11,Reducing Sugars (%),6.6,6.557022873009493,4.30e-02
+Table 2,12,Ramban-G12,Reducing Sugars (%),7.5,7.458939745463969,4.11e-02
+Table 2,13,Ramban-G13,Reducing Sugars (%),7.2,7.207355934866383,-7.36e-03
+Table 2,14,Ramban-G14,Reducing Sugars (%),4.5,4.512896649601527,-1.29e-02
+Table 2,15,Ramban-G15,Reducing Sugars (%),7.6,7.586729094489476,1.33e-02
+Table 2,16,Ramban-G16,Reducing Sugars (%),4.6,4.59466925122984,5.33e-03
+Table 2,17,Ramban-G17,Reducing Sugars (%),5.2,5.150018098403387,5.00e-02
+Table 2,18,Ramban-G18,Reducing Sugars (%),7.8,7.802895852243553,-2.90e-03
+Table 2,19,Ramban-G19,Reducing Sugars (%),7.2,7.192687263997453,7.31e-03
+Table 2,20,Ramban-G20,Reducing Sugars (%),8.5,8.450107486113321,4.99e-02
+Table 2,21,Poonch-G1,Reducing Sugars (%),7.2,7.242961221492164,-4.30e-02
+Table 2,22,Poonch-G2,Reducing Sugars (%),6.7,6.6803442010134715,1.97e-02
+Table 2,23,Poonch-G3,Reducing Sugars (%),3.7,3.6901510373169826,9.85e-03
+Table 2,24,Poonch-G4,Reducing Sugars (%),5.4,5.416609559274431,-1.66e-02
+Table 2,25,Poonch-G5,Reducing Sugars (%),4.8,4.7707749163948705,2.92e-02
+Table 2,26,Poonch-G6,Reducing Sugars (%),4.6,4.637134753288227,-3.71e-02
+Table 2,27,Poonch-G7,Reducing Sugars (%),9.2,9.229966494940408,-3.00e-02
+Table 2,28,Poonch-G8,Reducing Sugars (%),5.6,5.57651566540059,2.35e-02
+Table 2,29,Poonch-G9,Reducing Sugars (%),8.7,8.719893297615814,-1.99e-02
+Table 2,30,Poonch-G10,Reducing Sugars (%),7.1,7.076173343782757,2.38e-02
+Table 2,31,Poonch-G11,Reducing Sugars (%),8.1,8.107311212312386,-7.31e-03
+Table 2,32,Poonch-G12,Reducing Sugars (%),6.3,6.26661368656271,3.34e-02
+Table 2,33,Poonch-G13,Reducing Sugars (%),6.7,6.7344944731460625,-3.45e-02
+Table 2,34,Poonch-G14,Reducing Sugars (%),6.2,6.202861471058843,-2.86e-03
+Table 2,35,Poonch-G15,Reducing Sugars (%),4.3,4.3300308231276805,-3.00e-02
+Table 2,36,Rajouri-G1,Reducing Sugars (%),7.7,7.651448326147484,4.86e-02
+Table 2,37,Rajouri-G2,Reducing Sugars (%),4.9,4.868865883377392,3.11e-02
+Table 2,38,Rajouri-G3,Reducing Sugars (%),3.3,3.253190588518159,4.68e-02
+Table 2,39,Rajouri-G4,Reducing Sugars (%),7.2,7.166475464215157,3.35e-02
+Table 2,40,Rajouri-G5,Reducing Sugars (%),4.2,4.215797280264408,-1.58e-02
+Table 2,41,Rajouri-G6,Reducing Sugars (%),9,9.02488908142336,-2.49e-02
+Table 2,42,Rajouri-G7,Reducing Sugars (%),9.1,9.109750035116301,-9.75e-03
+Table 2,43,Rajouri-G8,Reducing Sugars (%),8.9,8.863645658388826,3.64e-02
+Table 2,44,Rajouri-G9,Reducing Sugars (%),5.4,5.4319998116093,-3.20e-02
+Table 2,45,Rajouri-G10,Reducing Sugars (%),3.2,3.1973766841318647,2.62e-03
+Table 2,46,Rajouri-G11,Reducing Sugars (%),8.9,8.94840694430267,-4.84e-02
+Table 2,47,Rajouri-G12,Reducing Sugars (%),5.8,5.797560134399081,2.44e-03
+Table 2,48,Rajouri-G13,Reducing Sugars (%),9.2,9.189925359975119,1.01e-02
+Table 2,49,Rajouri-G14,Reducing Sugars (%),9.2,9.170805855662294,2.92e-02
+Table 2,50,Rajouri-G15,Reducing Sugars (%),8.5,8.47395956944437,2.60e-02
+Table 2,1,Ramban-G1,Non-reducing Sugars (%),3.5,3.4661302358992185,3.39e-02
+Table 2,2,Ramban-G2,Non-reducing Sugars (%),3.9,3.8559202329882787,4.41e-02
+Table 2,3,Ramban-G3,Non-reducing Sugars (%),5.9,5.859887687522485,4.01e-02
+Table 2,4,Ramban-G4,Non-reducing Sugars (%),3.6,3.562764622171994,3.72e-02
+Table 2,5,Ramban-G5,Non-reducing Sugars (%),2.9,2.928818810750198,-2.88e-02
+Table 2,6,Ramban-G6,Non-reducing Sugars (%),4.6,4.594245428570906,5.75e-03
+Table 2,7,Ramban-G7,Non-reducing Sugars (%),6.2,6.225465528891358,-2.55e-02
+Table 2,8,Ramban-G8,Non-reducing Sugars (%),5.2,5.192928125702384,7.07e-03
+Table 2,9,Ramban-G9,Non-reducing Sugars (%),4.7,4.6512630313842696,4.87e-02
+Table 2,10,Ramban-G10,Non-reducing Sugars (%),2.6,2.617858923214305,-1.79e-02
+Table 2,11,Ramban-G11,Non-reducing Sugars (%),4.8,4.844531074806429,-4.45e-02
+Table 2,12,Ramban-G12,Non-reducing Sugars (%),6.5,6.457231555448332,4.28e-02
+Table 2,13,Ramban-G13,Non-reducing Sugars (%),2.8,2.8023612655170536,-2.36e-03
+Table 2,14,Ramban-G14,Non-reducing Sugars (%),4.4,4.4288175051640675,-2.88e-02
+Table 2,15,Ramban-G15,Non-reducing Sugars (%),6,5.9727042092902085,2.73e-02
+Table 2,16,Ramban-G16,Non-reducing Sugars (%),5.4,5.385305056343079,1.47e-02
+Table 2,17,Ramban-G17,Non-reducing Sugars (%),5.2,5.197167686279652,2.83e-03
+Table 2,18,Ramban-G18,Non-reducing Sugars (%),5.2,5.22068156114457,-2.07e-02
+Table 2,19,Ramban-G19,Non-reducing Sugars (%),3.7,3.7458119502449474,-4.58e-02
+Table 2,20,Ramban-G20,Non-reducing Sugars (%),3.5,3.4624449303373215,3.76e-02
+Table 2,21,Poonch-G1,Non-reducing Sugars (%),5.7,5.680252968557609,1.97e-02
+Table 2,22,Poonch-G2,Non-reducing Sugars (%),5.7,5.683487597120477,1.65e-02
+Table 2,23,Poonch-G3,Non-reducing Sugars (%),5.9,5.928410969894446,-2.84e-02
+Table 2,24,Poonch-G4,Non-reducing Sugars (%),6.1,6.1269343759928265,-2.69e-02
+Table 2,25,Poonch-G5,Non-reducing Sugars (%),4.4,4.398772315102033,1.23e-03
+Table 2,26,Poonch-G6,Non-reducing Sugars (%),4.4,4.356520067154959,4.35e-02
+Table 2,27,Poonch-G7,Non-reducing Sugars (%),5.6,5.632669269557133,-3.27e-02
+Table 2,28,Poonch-G8,Non-reducing Sugars (%),5,4.99484490234439,5.16e-03
+Table 2,29,Poonch-G9,Non-reducing Sugars (%),5.2,5.218457572208124,-1.85e-02
+Table 2,30,Poonch-G10,Non-reducing Sugars (%),5.6,5.621908478575234,-2.19e-02
+Table 2,31,Poonch-G11,Non-reducing Sugars (%),6,6.027022969815535,-2.70e-02
+Table 2,32,Poonch-G12,Non-reducing Sugars (%),3.7,3.653379174461604,4.66e-02
+Table 2,33,Poonch-G13,Non-reducing Sugars (%),3.8,3.8150066963517593,-1.50e-02
+Table 2,34,Poonch-G14,Non-reducing Sugars (%),2.6,2.604122341315737,-4.12e-03
+Table 2,35,Poonch-G15,Non-reducing Sugars (%),4.7,4.686604606283549,1.34e-02
+Table 2,36,Rajouri-G1,Non-reducing Sugars (%),2.4,2.354551777325991,4.54e-02
+Table 2,37,Rajouri-G2,Non-reducing Sugars (%),4.2,4.202071477969579,-2.07e-03
+Table 2,38,Rajouri-G3,Non-reducing Sugars (%),4.5,4.53337192924258,-3.34e-02
+Table 2,39,Rajouri-G4,Non-reducing Sugars (%),3.4,3.432127384151623,-3.21e-02
+Table 2,40,Rajouri-G5,Non-reducing Sugars (%),4.7,4.7405830204467465,-4.06e-02
+Table 2,41,Rajouri-G6,Non-reducing Sugars (%),2.3,2.331151074737913,-3.12e-02
+Table 2,42,Rajouri-G7,Non-reducing Sugars (%),2.4,2.3605972116216223,3.94e-02
+Table 2,43,Rajouri-G8,Non-reducing Sugars (%),5.7,5.73718241083653,-3.72e-02
+Table 2,44,Rajouri-G9,Non-reducing Sugars (%),3.7,3.7488197580684304,-4.88e-02
+Table 2,45,Rajouri-G10,Non-reducing Sugars (%),2.7,2.746360204403105,-4.64e-02
+Table 2,46,Rajouri-G11,Non-reducing Sugars (%),4.4,4.445646018235658,-4.56e-02
+Table 2,47,Rajouri-G12,Non-reducing Sugars (%),5.5,5.510972278324027,-1.10e-02
+Table 2,48,Rajouri-G13,Non-reducing Sugars (%),3.1,3.128030418236426,-2.80e-02
+Table 2,49,Rajouri-G14,Non-reducing Sugars (%),4.9,4.878429046021701,2.16e-02
+Table 2,50,Rajouri-G15,Non-reducing Sugars (%),2.6,2.5669940994732023,3.30e-02
+Table 2,1,Ramban-G1,Crude Fiber (%),6.4,6.379081294310481,2.09e-02
+Table 2,2,Ramban-G2,Crude Fiber (%),9,8.969315010467998,3.07e-02
+Table 2,3,Ramban-G3,Crude Fiber (%),9,9.019429656694575,-1.94e-02
+Table 2,4,Ramban-G4,Crude Fiber (%),9.5,9.542121468090315,-4.21e-02
+Table 2,5,Ramban-G5,Crude Fiber (%),10,10.020893202102371,-2.09e-02
+Table 2,6,Ramban-G6,Crude Fiber (%),11.4,11.369601229097686,3.04e-02
+Table 2,7,Ramban-G7,Crude Fiber (%),8.9,8.888021880826454,1.20e-02
+Table 2,8,Ramban-G8,Crude Fiber (%),7.8,7.843964953882728,-4.40e-02
+Table 2,9,Ramban-G9,Crude Fiber (%),10.4,10.394005451751,5.99e-03
+Table 2,10,Ramban-G10,Crude Fiber (%),7.6,7.5624941568152,3.75e-02
+Table 2,11,Ramban-G11,Crude Fiber (%),8.5,8.470445671810435,2.96e-02
+Table 2,12,Ramban-G12,Crude Fiber (%),6.5,6.523664459248236,-2.37e-02
+Table 2,13,Ramban-G13,Crude Fiber (%),6.2,6.23689401444347,-3.69e-02
+Table 2,14,Ramban-G14,Crude Fiber (%),11.3,11.298301439260795,1.70e-03
+Table 2,15,Ramban-G15,Crude Fiber (%),10.6,10.614292650765911,-1.43e-02
+Table 2,16,Ramban-G16,Crude Fiber (%),9.9,9.858260712905969,4.17e-02
+Table 2,17,Ramban-G17,Crude Fiber (%),8.3,8.308345899837057,-8.35e-03
+Table 2,18,Ramban-G18,Crude Fiber (%),7,7.035789328382567,-3.58e-02
+Table 2,19,Ramban-G19,Crude Fiber (%),6.9,6.944760030423865,-4.48e-02
+Table 2,20,Ramban-G20,Crude Fiber (%),7.5,7.451311650088814,4.87e-02
+Table 2,21,Poonch-G1,Crude Fiber (%),9.1,9.065823989413051,3.42e-02
+Table 2,22,Poonch-G2,Crude Fiber (%),10,9.958817982580337,4.12e-02
+Table 2,23,Poonch-G3,Crude Fiber (%),9.7,9.66506583427575,3.49e-02
+Table 2,24,Poonch-G4,Crude Fiber (%),7.6,7.611643043508091,-1.16e-02
+Table 2,25,Poonch-G5,Crude Fiber (%),11.3,11.256272515581248,4.37e-02
+Table 2,26,Poonch-G6,Crude Fiber (%),10.1,10.08464335015715,1.54e-02
+Table 2,27,Poonch-G7,Crude Fiber (%),9.1,9.093511883561563,6.49e-03
+Table 2,28,Poonch-G8,Crude Fiber (%),9.4,9.403292029665502,-3.29e-03
+Table 2,29,Poonch-G9,Crude Fiber (%),8.4,8.365840337110065,3.42e-02
+Table 2,30,Poonch-G10,Crude Fiber (%),7.4,7.43774734330625,-3.77e-02
+Table 2,31,Poonch-G11,Crude Fiber (%),8,8.022252464716813,-2.23e-02
+Table 2,32,Poonch-G12,Crude Fiber (%),10.2,10.192368996507593,7.63e-03
+Table 2,33,Poonch-G13,Crude Fiber (%),6.2,6.177724838600682,2.23e-02
+Table 2,34,Poonch-G14,Crude Fiber (%),6.7,6.726792258737348,-2.68e-02
+Table 2,35,Poonch-G15,Crude Fiber (%),6.3,6.348414266917464,-4.84e-02
+Table 2,36,Rajouri-G1,Crude Fiber (%),6.3,6.319935532522439,-1.99e-02
+Table 2,37,Rajouri-G2,Crude Fiber (%),10.7,10.71948715365944,-1.95e-02
+Table 2,38,Rajouri-G3,Crude Fiber (%),9.9,9.899752440652128,2.48e-04
+Table 2,39,Rajouri-G4,Crude Fiber (%),8.7,8.660538677071557,3.95e-02
+Table 2,40,Rajouri-G5,Crude Fiber (%),6.6,6.628304467515408,-2.83e-02
+Table 2,41,Rajouri-G6,Crude Fiber (%),8.8,8.754725725630895,4.53e-02
+Table 2,42,Rajouri-G7,Crude Fiber (%),8.7,8.656747562215054,4.33e-02
+Table 2,43,Rajouri-G8,Crude Fiber (%),7,7.035290097514082,-3.53e-02
+Table 2,44,Rajouri-G9,Crude Fiber (%),8.4,8.442798905885054,-4.28e-02
+Table 2,45,Rajouri-G10,Crude Fiber (%),8.3,8.251925565745816,4.81e-02
+Table 2,46,Rajouri-G11,Crude Fiber (%),9.4,9.425590529481969,-2.56e-02
+Table 2,47,Rajouri-G12,Crude Fiber (%),9.5,9.529505714685277,-2.95e-02
+Table 2,48,Rajouri-G13,Crude Fiber (%),6.3,6.34464165276904,-4.46e-02
+Table 2,49,Rajouri-G14,Crude Fiber (%),8.1,8.122908118982945,-2.29e-02
+Table 2,50,Rajouri-G15,Crude Fiber (%),9.5,9.479643544856877,2.04e-02
+Table 3,1,Ramban-G1,Total Phenolics (mg GAE/100 g),158.5,158.451364260111,4.86e-02
+Table 3,2,Ramban-G2,Total Phenolics (mg GAE/100 g),266.4,266.3687895905773,3.12e-02
+Table 3,3,Ramban-G3,Total Phenolics (mg GAE/100 g),225.4,225.40246530127615,-2.47e-03
+Table 3,4,Ramban-G4,Total Phenolics (mg GAE/100 g),200.4,200.42873409010497,-2.87e-02
+Table 3,5,Ramban-G5,Total Phenolics (mg GAE/100 g),117.5,117.52229135486836,-2.23e-02
+Table 3,6,Ramban-G6,Total Phenolics (mg GAE/100 g),117.5,117.51777365897075,-1.78e-02
+Table 3,7,Ramban-G7,Total Phenolics (mg GAE/100 g),99.2,99.17906055910376,2.09e-02
+Table 3,8,Ramban-G8,Total Phenolics (mg GAE/100 g),250.5,250.53479210364537,-3.48e-02
+Table 3,9,Ramban-G9,Total Phenolics (mg GAE/100 g),200.9,200.88884169950302,1.12e-02
+Table 3,10,Ramban-G10,Total Phenolics (mg GAE/100 g),220.9,220.92199382119935,-2.20e-02
+Table 3,11,Ramban-G11,Total Phenolics (mg GAE/100 g),92.2,92.1554757816038,4.45e-02
+Table 3,12,Ramban-G12,Total Phenolics (mg GAE/100 g),270,269.9641153099415,3.59e-02
+Table 3,13,Ramban-G13,Total Phenolics (mg GAE/100 g),244.2,244.216506621919,-1.65e-02
+Table 3,14,Ramban-G14,Total Phenolics (mg GAE/100 g),128.1,128.07111543004112,2.89e-02
+Table 3,15,Ramban-G15,Total Phenolics (mg GAE/100 g),122.4,122.35581635788995,4.42e-02
+Table 3,16,Ramban-G16,Total Phenolics (mg GAE/100 g),122.7,122.65166469554816,4.83e-02
+Table 3,17,Ramban-G17,Total Phenolics (mg GAE/100 g),145.3,145.2845721063214,1.54e-02
+Table 3,18,Ramban-G18,Total Phenolics (mg GAE/100 g),186.6,186.58687964471815,1.31e-02
+Table 3,19,Ramban-G19,Total Phenolics (mg GAE/100 g),169.2,169.2033019916683,-3.30e-03
+Table 3,20,Ramban-G20,Total Phenolics (mg GAE/100 g),142.8,142.84721795909326,-4.72e-02
+Table 3,21,Poonch-G1,Total Phenolics (mg GAE/100 g),202.9,202.9000471815017,-4.72e-05
+Table 3,22,Poonch-G2,Total Phenolics (mg GAE/100 g),114.4,114.42720010012744,-2.72e-02
+Table 3,23,Poonch-G3,Total Phenolics (mg GAE/100 g),143,143.01869267064637,-1.87e-02
+Table 3,24,Poonch-G4,Total Phenolics (mg GAE/100 g),156.9,156.91957324890848,-1.96e-02
+Table 3,25,Poonch-G5,Total Phenolics (mg GAE/100 g),173.7,173.72190804385082,-2.19e-02
+Table 3,26,Poonch-G6,Total Phenolics (mg GAE/100 g),235.4,235.36345756891143,3.65e-02
+Table 3,27,Poonch-G7,Total Phenolics (mg GAE/100 g),125.7,125.69889939826078,1.10e-03
+Table 3,28,Poonch-G8,Total Phenolics (mg GAE/100 g),184.6,184.61611031486945,-1.61e-02
+Table 3,29,Poonch-G9,Total Phenolics (mg GAE/100 g),199.3,199.25924874786057,4.08e-02
+Table 3,30,Poonch-G10,Total Phenolics (mg GAE/100 g),97,97.00016230245558,-1.62e-04
+Table 3,31,Poonch-G11,Total Phenolics (mg GAE/100 g),202.1,202.0931507611394,6.85e-03
+Table 3,32,Poonch-G12,Total Phenolics (mg GAE/100 g),120.2,120.2391683666297,-3.92e-02
+Table 3,33,Poonch-G13,Total Phenolics (mg GAE/100 g),100.5,100.48416336614285,1.58e-02
+Table 3,34,Poonch-G14,Total Phenolics (mg GAE/100 g),266,266.02626112754933,-2.63e-02
+Table 3,35,Poonch-G15,Total Phenolics (mg GAE/100 g),269.2,269.162879794865,3.71e-02
+Table 3,36,Rajouri-G1,Total Phenolics (mg GAE/100 g),239.7,239.71282330221317,-1.28e-02
+Table 3,37,Rajouri-G2,Total Phenolics (mg GAE/100 g),145.4,145.35415896617232,4.58e-02
+Table 3,38,Rajouri-G3,Total Phenolics (mg GAE/100 g),106.6,106.5939869533957,6.01e-03
+Table 3,39,Rajouri-G4,Total Phenolics (mg GAE/100 g),216.5,216.45684586572702,4.32e-02
+Table 3,40,Rajouri-G5,Total Phenolics (mg GAE/100 g),170.7,170.74056207742734,-4.06e-02
+Table 3,41,Rajouri-G6,Total Phenolics (mg GAE/100 g),111.2,111.15776138642707,4.22e-02
+Table 3,42,Rajouri-G7,Total Phenolics (mg GAE/100 g),181,181.04663526384093,-4.66e-02
+Table 3,43,Rajouri-G8,Total Phenolics (mg GAE/100 g),94.7,94.74097000488041,-4.10e-02
+Table 3,44,Rajouri-G9,Total Phenolics (mg GAE/100 g),258.6,258.6157113093559,-1.57e-02
+Table 3,45,Rajouri-G10,Total Phenolics (mg GAE/100 g),136.8,136.76949055368317,3.05e-02
+Table 3,46,Rajouri-G11,Total Phenolics (mg GAE/100 g),212.4,212.39042385950083,9.58e-03
+Table 3,47,Rajouri-G12,Total Phenolics (mg GAE/100 g),146.7,146.68348455154666,1.65e-02
+Table 3,48,Rajouri-G13,Total Phenolics (mg GAE/100 g),185.7,185.70874036660396,-8.74e-03
+Table 3,49,Rajouri-G14,Total Phenolics (mg GAE/100 g),190.7,190.6988353209963,1.16e-03
+Table 3,50,Rajouri-G15,Total Phenolics (mg GAE/100 g),122.9,122.92323951993122,-2.32e-02
+Table 3,1,Ramban-G1,Flavonoids (mg QE/100 g),80.5,80.49295616083782,7.04e-03
+Table 3,2,Ramban-G2,Flavonoids (mg QE/100 g),68.3,68.30082802474189,-8.28e-04
+Table 3,3,Ramban-G3,Flavonoids (mg QE/100 g),78.6,78.60658363607466,-6.58e-03
+Table 3,4,Ramban-G4,Flavonoids (mg QE/100 g),75.8,75.80567487181358,-5.67e-03
+Table 3,5,Ramban-G5,Flavonoids (mg QE/100 g),57.2,57.18832867145504,1.17e-02
+Table 3,6,Ramban-G6,Flavonoids (mg QE/100 g),77.5,77.50151453594943,-1.51e-03
+Table 3,7,Ramban-G7,Flavonoids (mg QE/100 g),25.2,25.248479878655353,-4.85e-02
+Table 3,8,Ramban-G8,Flavonoids (mg QE/100 g),32,31.988125473680405,1.19e-02
+Table 3,9,Ramban-G9,Flavonoids (mg QE/100 g),22.5,22.535751014690735,-3.58e-02
+Table 3,10,Ramban-G10,Flavonoids (mg QE/100 g),40.1,40.098211738856676,1.79e-03
+Table 3,11,Ramban-G11,Flavonoids (mg QE/100 g),44.1,44.07006606353052,2.99e-02
+Table 3,12,Ramban-G12,Flavonoids (mg QE/100 g),36.7,36.713584292223274,-1.36e-02
+Table 3,13,Ramban-G13,Flavonoids (mg QE/100 g),71.7,71.66184182382597,3.82e-02
+Table 3,14,Ramban-G14,Flavonoids (mg QE/100 g),42.1,42.06843358368805,3.16e-02
+Table 3,15,Ramban-G15,Flavonoids (mg QE/100 g),37.3,37.314593757398775,-1.46e-02
+Table 3,16,Ramban-G16,Flavonoids (mg QE/100 g),53.7,53.727044414022174,-2.70e-02
+Table 3,17,Ramban-G17,Flavonoids (mg QE/100 g),28.5,28.535948905917618,-3.59e-02
+Table 3,18,Ramban-G18,Flavonoids (mg QE/100 g),70,69.99775069327829,2.25e-03
+Table 3,19,Ramban-G19,Flavonoids (mg QE/100 g),24.4,24.37432535872163,2.57e-02
+Table 3,20,Ramban-G20,Flavonoids (mg QE/100 g),81.6,81.57781092485244,2.22e-02
+Table 3,21,Poonch-G1,Flavonoids (mg QE/100 g),68.1,68.11974703490043,-1.97e-02
+Table 3,22,Poonch-G2,Flavonoids (mg QE/100 g),32.2,32.15947323219261,4.05e-02
+Table 3,23,Poonch-G3,Flavonoids (mg QE/100 g),20,20.04623674364987,-4.62e-02
+Table 3,24,Poonch-G4,Flavonoids (mg QE/100 g),70.8,70.82943156411811,-2.94e-02
+Table 3,25,Poonch-G5,Flavonoids (mg QE/100 g),64,64.0199554592456,-2.00e-02
+Table 3,26,Poonch-G6,Flavonoids (mg QE/100 g),65.4,65.4087494361699,-8.75e-03
+Table 3,27,Poonch-G7,Flavonoids (mg QE/100 g),68.1,68.0586507372088,4.13e-02
+Table 3,28,Poonch-G8,Flavonoids (mg QE/100 g),24.3,24.342599663727466,-4.26e-02
+Table 3,29,Poonch-G9,Flavonoids (mg QE/100 g),42.2,42.175801179725894,2.42e-02
+Table 3,30,Poonch-G10,Flavonoids (mg QE/100 g),27,26.964990032225632,3.50e-02
+Table 3,31,Poonch-G11,Flavonoids (mg QE/100 g),73.8,73.81658480239972,-1.66e-02
+Table 3,32,Poonch-G12,Flavonoids (mg QE/100 g),58.8,58.78079255208789,1.92e-02
+Table 3,33,Poonch-G13,Flavonoids (mg QE/100 g),40.4,40.4473061582611,-4.73e-02
+Table 3,34,Poonch-G14,Flavonoids (mg QE/100 g),23.7,23.68510856293368,1.49e-02
+Table 3,35,Poonch-G15,Flavonoids (mg QE/100 g),39.2,39.198591571572024,1.41e-03
+Table 3,36,Rajouri-G1,Flavonoids (mg QE/100 g),40.1,40.08899429107704,1.10e-02
+Table 3,37,Rajouri-G2,Flavonoids (mg QE/100 g),65.4,65.44630738179661,-4.63e-02
+Table 3,38,Rajouri-G3,Flavonoids (mg QE/100 g),59.7,59.67485345397186,2.51e-02
+Table 3,39,Rajouri-G4,Flavonoids (mg QE/100 g),75.3,75.32823895953568,-2.82e-02
+Table 3,40,Rajouri-G5,Flavonoids (mg QE/100 g),49.3,49.30787580765422,-7.88e-03
+Table 3,41,Rajouri-G6,Flavonoids (mg QE/100 g),27.2,27.198559220331518,1.44e-03
+Table 3,42,Rajouri-G7,Flavonoids (mg QE/100 g),64.4,64.42044815888178,-2.04e-02
+Table 3,43,Rajouri-G8,Flavonoids (mg QE/100 g),67.4,67.40122254827948,-1.22e-03
+Table 3,44,Rajouri-G9,Flavonoids (mg QE/100 g),54.9,54.89208028760741,7.92e-03
+Table 3,45,Rajouri-G10,Flavonoids (mg QE/100 g),68,68.03964218315097,-3.96e-02
+Table 3,46,Rajouri-G11,Flavonoids (mg QE/100 g),50.7,50.6609838920473,3.90e-02
+Table 3,47,Rajouri-G12,Flavonoids (mg QE/100 g),52.5,52.47534840225103,2.47e-02
+Table 3,48,Rajouri-G13,Flavonoids (mg QE/100 g),46.5,46.506821851081064,-6.82e-03
+Table 3,49,Rajouri-G14,Flavonoids (mg QE/100 g),21.3,21.29377924685477,6.22e-03
+Table 3,50,Rajouri-G15,Flavonoids (mg QE/100 g),26.5,26.464792472480188,3.52e-02
+Table 3,1,Ramban-G1,Anthocyanins (mg C3G/100 g),12,11.982586723599683,1.74e-02
+Table 3,2,Ramban-G2,Anthocyanins (mg C3G/100 g),27,27.046619240468132,-4.66e-02
+Table 3,3,Ramban-G3,Anthocyanins (mg C3G/100 g),19,19.027463928800536,-2.75e-02
+Table 3,4,Ramban-G4,Anthocyanins (mg C3G/100 g),23.9,23.8634102100011,3.66e-02
+Table 3,5,Ramban-G5,Anthocyanins (mg C3G/100 g),33.8,33.79840520075972,1.59e-03
+Table 3,6,Ramban-G6,Anthocyanins (mg C3G/100 g),17.4,17.407376505806987,-7.38e-03
+Table 3,7,Ramban-G7,Anthocyanins (mg C3G/100 g),21.4,21.41853478358718,-1.85e-02
+Table 3,8,Ramban-G8,Anthocyanins (mg C3G/100 g),30,30.013223349721912,-1.32e-02
+Table 3,9,Ramban-G9,Anthocyanins (mg C3G/100 g),16.9,16.8970743207414,2.93e-03
+Table 3,10,Ramban-G10,Anthocyanins (mg C3G/100 g),13.1,13.116799754736945,-1.68e-02
+Table 3,11,Ramban-G11,Anthocyanins (mg C3G/100 g),18.4,18.414811177552824,-1.48e-02
+Table 3,12,Ramban-G12,Anthocyanins (mg C3G/100 g),15.2,15.21441005262471,-1.44e-02
+Table 3,13,Ramban-G13,Anthocyanins (mg C3G/100 g),34.3,34.34947154333007,-4.95e-02
+Table 3,14,Ramban-G14,Anthocyanins (mg C3G/100 g),31.3,31.322197451153983,-2.22e-02
+Table 3,15,Ramban-G15,Anthocyanins (mg C3G/100 g),27,26.971753537109546,2.82e-02
+Table 3,16,Ramban-G16,Anthocyanins (mg C3G/100 g),32.9,32.89936869567417,6.31e-04
+Table 3,17,Ramban-G17,Anthocyanins (mg C3G/100 g),31.2,31.211434714787952,-1.14e-02
+Table 3,18,Ramban-G18,Anthocyanins (mg C3G/100 g),15.8,15.845594466262291,-4.56e-02
+Table 3,19,Ramban-G19,Anthocyanins (mg C3G/100 g),33.4,33.42471906240045,-2.47e-02
+Table 3,20,Ramban-G20,Anthocyanins (mg C3G/100 g),24.6,24.629621823699704,-2.96e-02
+Table 3,21,Poonch-G1,Anthocyanins (mg C3G/100 g),31.3,31.305259863585157,-5.26e-03
+Table 3,22,Poonch-G2,Anthocyanins (mg C3G/100 g),33.5,33.51267336809498,-1.27e-02
+Table 3,23,Poonch-G3,Anthocyanins (mg C3G/100 g),19.1,19.11828652679941,-1.83e-02
+Table 3,24,Poonch-G4,Anthocyanins (mg C3G/100 g),13.9,13.94029292073915,-4.03e-02
+Table 3,25,Poonch-G5,Anthocyanins (mg C3G/100 g),16.9,16.87558554729435,2.44e-02
+Table 3,26,Poonch-G6,Anthocyanins (mg C3G/100 g),21.8,21.834983936793783,-3.50e-02
+Table 3,27,Poonch-G7,Anthocyanins (mg C3G/100 g),31.6,31.56856767147008,3.14e-02
+Table 3,28,Poonch-G8,Anthocyanins (mg C3G/100 g),32.6,32.63219152308295,-3.22e-02
+Table 3,29,Poonch-G9,Anthocyanins (mg C3G/100 g),11.4,11.373108050226648,2.69e-02
+Table 3,30,Poonch-G10,Anthocyanins (mg C3G/100 g),23.9,23.91760783418139,-1.76e-02
+Table 3,31,Poonch-G11,Anthocyanins (mg C3G/100 g),21.6,21.593533978404597,6.47e-03
+Table 3,32,Poonch-G12,Anthocyanins (mg C3G/100 g),16.7,16.73048448072118,-3.05e-02
+Table 3,33,Poonch-G13,Anthocyanins (mg C3G/100 g),14.2,14.1846476466087,1.54e-02
+Table 3,34,Poonch-G14,Anthocyanins (mg C3G/100 g),19.6,19.606617767950336,-6.62e-03
+Table 3,35,Poonch-G15,Anthocyanins (mg C3G/100 g),34.7,34.67845162742173,2.15e-02
+Table 3,36,Rajouri-G1,Anthocyanins (mg C3G/100 g),19.2,19.247753007316803,-4.78e-02
+Table 3,37,Rajouri-G2,Anthocyanins (mg C3G/100 g),24.1,24.117886481409816,-1.79e-02
+Table 3,38,Rajouri-G3,Anthocyanins (mg C3G/100 g),28.7,28.70517207648993,-5.17e-03
+Table 3,39,Rajouri-G4,Anthocyanins (mg C3G/100 g),20.3,20.254377099244422,4.56e-02
+Table 3,40,Rajouri-G5,Anthocyanins (mg C3G/100 g),35.4,35.39737385975192,2.63e-03
+Table 3,41,Rajouri-G6,Anthocyanins (mg C3G/100 g),35.2,35.16493764405857,3.51e-02
+Table 3,42,Rajouri-G7,Anthocyanins (mg C3G/100 g),17.5,17.469379166051567,3.06e-02
+Table 3,43,Rajouri-G8,Anthocyanins (mg C3G/100 g),23.6,23.581487796720396,1.85e-02
+Table 3,44,Rajouri-G9,Anthocyanins (mg C3G/100 g),18.7,18.691869914437564,8.13e-03
+Table 3,45,Rajouri-G10,Anthocyanins (mg C3G/100 g),18.3,18.292528309998943,7.47e-03
+Table 3,46,Rajouri-G11,Anthocyanins (mg C3G/100 g),12.1,12.118484989127866,-1.85e-02
+Table 3,47,Rajouri-G12,Anthocyanins (mg C3G/100 g),26.4,26.378151916099434,2.18e-02
+Table 3,48,Rajouri-G13,Anthocyanins (mg C3G/100 g),23.7,23.71670767839865,-1.67e-02
+Table 3,49,Rajouri-G14,Anthocyanins (mg C3G/100 g),12.5,12.481820906124735,1.82e-02
+Table 3,50,Rajouri-G15,Anthocyanins (mg C3G/100 g),18.1,18.138296959491626,-3.83e-02
+Table 3,1,Ramban-G1,Ascorbic Acid (mg/100 g),20.8,20.75150852370981,4.85e-02
+Table 3,2,Ramban-G2,Ascorbic Acid (mg/100 g),10.9,10.921559792804494,-2.16e-02
+Table 3,3,Ramban-G3,Ascorbic Acid (mg/100 g),9.5,9.52995461974098,-3.00e-02
+Table 3,4,Ramban-G4,Ascorbic Acid (mg/100 g),14.6,14.594955576080178,5.04e-03
+Table 3,5,Ramban-G5,Ascorbic Acid (mg/100 g),21.9,21.889061675425832,1.09e-02
+Table 3,6,Ramban-G6,Ascorbic Acid (mg/100 g),11,10.958212491219056,4.18e-02
+Table 3,7,Ramban-G7,Ascorbic Acid (mg/100 g),17.3,17.280392546866416,1.96e-02
+Table 3,8,Ramban-G8,Ascorbic Acid (mg/100 g),18.6,18.595808345332152,4.19e-03
+Table 3,9,Ramban-G9,Ascorbic Acid (mg/100 g),10.9,10.893271896688276,6.73e-03
+Table 3,10,Ramban-G10,Ascorbic Acid (mg/100 g),18.1,18.104780324594337,-4.78e-03
+Table 3,11,Ramban-G11,Ascorbic Acid (mg/100 g),12.8,12.806412050973023,-6.41e-03
+Table 3,12,Ramban-G12,Ascorbic Acid (mg/100 g),16.7,16.69489570972562,5.10e-03
+Table 3,13,Ramban-G13,Ascorbic Acid (mg/100 g),16.7,16.712886748185156,-1.29e-02
+Table 3,14,Ramban-G14,Ascorbic Acid (mg/100 g),15.3,15.27588785589895,2.41e-02
+Table 3,15,Ramban-G15,Ascorbic Acid (mg/100 g),8.7,8.727259619799803,-2.73e-02
+Table 3,16,Ramban-G16,Ascorbic Acid (mg/100 g),19.7,19.678946685161797,2.11e-02
+Table 3,17,Ramban-G17,Ascorbic Acid (mg/100 g),12.1,12.115466955084518,-1.55e-02
+Table 3,18,Ramban-G18,Ascorbic Acid (mg/100 g),10.1,10.141822102877857,-4.18e-02
+Table 3,19,Ramban-G19,Ascorbic Acid (mg/100 g),8,7.99939458085503,6.05e-04
+Table 3,20,Ramban-G20,Ascorbic Acid (mg/100 g),16.1,16.086126264867154,1.39e-02
+Table 3,21,Poonch-G1,Ascorbic Acid (mg/100 g),17.4,17.36019611908155,3.98e-02
+Table 3,22,Poonch-G2,Ascorbic Acid (mg/100 g),7.6,7.643841085239486,-4.38e-02
+Table 3,23,Poonch-G3,Ascorbic Acid (mg/100 g),14.9,14.927767956999432,-2.78e-02
+Table 3,24,Poonch-G4,Ascorbic Acid (mg/100 g),10.7,10.729487895409688,-2.95e-02
+Table 3,25,Poonch-G5,Ascorbic Acid (mg/100 g),16.9,16.88404001901891,1.60e-02
+Table 3,26,Poonch-G6,Ascorbic Acid (mg/100 g),10,9.963186506373376,3.68e-02
+Table 3,27,Poonch-G7,Ascorbic Acid (mg/100 g),17.6,17.556784750106253,4.32e-02
+Table 3,28,Poonch-G8,Ascorbic Acid (mg/100 g),13.1,13.0850095906179,1.50e-02
+Table 3,29,Poonch-G9,Ascorbic Acid (mg/100 g),21.2,21.169930834429998,3.01e-02
+Table 3,30,Poonch-G10,Ascorbic Acid (mg/100 g),9.4,9.421557878946102,-2.16e-02
+Table 3,31,Poonch-G11,Ascorbic Acid (mg/100 g),12.4,12.413675360438802,-1.37e-02
+Table 3,32,Poonch-G12,Ascorbic Acid (mg/100 g),9.1,9.06806076223666,3.19e-02
+Table 3,33,Poonch-G13,Ascorbic Acid (mg/100 g),21,20.992996188694875,7.00e-03
+Table 3,34,Poonch-G14,Ascorbic Acid (mg/100 g),20.3,20.296888494700422,3.11e-03
+Table 3,35,Poonch-G15,Ascorbic Acid (mg/100 g),11.2,11.191741927412789,8.26e-03
+Table 3,36,Rajouri-G1,Ascorbic Acid (mg/100 g),17.1,17.101765476702433,-1.77e-03
+Table 3,37,Rajouri-G2,Ascorbic Acid (mg/100 g),19.4,19.413166342957872,-1.32e-02
+Table 3,38,Rajouri-G3,Ascorbic Acid (mg/100 g),15.6,15.561451930512098,3.85e-02
+Table 3,39,Rajouri-G4,Ascorbic Acid (mg/100 g),15.2,15.185863501833296,1.41e-02
+Table 3,40,Rajouri-G5,Ascorbic Acid (mg/100 g),11,10.95522867623664,4.48e-02
+Table 3,41,Rajouri-G6,Ascorbic Acid (mg/100 g),8.8,8.768610686746719,3.14e-02
+Table 3,42,Rajouri-G7,Ascorbic Acid (mg/100 g),20.6,20.589071641913904,1.09e-02
+Table 3,43,Rajouri-G8,Ascorbic Acid (mg/100 g),20.6,20.636145440300957,-3.61e-02
+Table 3,44,Rajouri-G9,Ascorbic Acid (mg/100 g),16.7,16.70659142191704,-6.59e-03
+Table 3,45,Rajouri-G10,Ascorbic Acid (mg/100 g),12.4,12.3837379284159,1.63e-02
+Table 3,46,Rajouri-G11,Ascorbic Acid (mg/100 g),12.5,12.533380746806117,-3.34e-02
+Table 3,47,Rajouri-G12,Ascorbic Acid (mg/100 g),18.1,18.07154847939252,2.85e-02
+Table 3,48,Rajouri-G13,Ascorbic Acid (mg/100 g),20.6,20.587520821302885,1.25e-02
+Table 3,49,Rajouri-G14,Ascorbic Acid (mg/100 g),20.4,20.440170436697226,-4.02e-02
+Table 3,50,Rajouri-G15,Ascorbic Acid (mg/100 g),18.9,18.864170524107074,3.58e-02
+Table 3,1,Ramban-G1,Antioxidant Activity (%),66,66.01821837694007,-1.82e-02
+Table 3,2,Ramban-G2,Antioxidant Activity (%),44.5,44.53938865230938,-3.94e-02
+Table 3,3,Ramban-G3,Antioxidant Activity (%),47.5,47.52270549264263,-2.27e-02
+Table 3,4,Ramban-G4,Antioxidant Activity (%),75.9,75.89433625829255,5.66e-03
+Table 3,5,Ramban-G5,Antioxidant Activity (%),64.6,64.64751879689422,-4.75e-02
+Table 3,6,Ramban-G6,Antioxidant Activity (%),41.7,41.654086487240235,4.59e-02
+Table 3,7,Ramban-G7,Antioxidant Activity (%),45.2,45.20665440034223,-6.65e-03
+Table 3,8,Ramban-G8,Antioxidant Activity (%),66.8,66.84481811066014,-4.48e-02
+Table 3,9,Ramban-G9,Antioxidant Activity (%),41.5,41.49487097807942,5.13e-03
+Table 3,10,Ramban-G10,Antioxidant Activity (%),47.5,47.49110997957369,8.89e-03
+Table 3,11,Ramban-G11,Antioxidant Activity (%),62.4,62.42625089061356,-2.63e-02
+Table 3,12,Ramban-G12,Antioxidant Activity (%),67.9,67.9379651111687,-3.80e-02
+Table 3,13,Ramban-G13,Antioxidant Activity (%),66.4,66.40050849085011,-5.08e-04
+Table 3,14,Ramban-G14,Antioxidant Activity (%),49.9,49.93436841423155,-3.44e-02
+Table 3,15,Ramban-G15,Antioxidant Activity (%),68.7,68.71890002188013,-1.89e-02
+Table 3,16,Ramban-G16,Antioxidant Activity (%),50.4,50.4340898686268,-3.41e-02
+Table 3,17,Ramban-G17,Antioxidant Activity (%),53.8,53.82788837913181,-2.79e-02
+Table 3,18,Ramban-G18,Antioxidant Activity (%),70,70.03991909704393,-3.99e-02
+Table 3,19,Ramban-G19,Antioxidant Activity (%),66.3,66.31086661331776,-1.09e-02
+Table 3,20,Ramban-G20,Antioxidant Activity (%),74,73.99510130402584,4.90e-03
+Table 3,21,Poonch-G1,Antioxidant Activity (%),66.6,66.61809635356322,-1.81e-02
+Table 3,22,Poonch-G2,Antioxidant Activity (%),63.2,63.17988122841565,2.01e-02
+Table 3,23,Poonch-G3,Antioxidant Activity (%),44.9,44.906478561381554,-6.48e-03
+Table 3,24,Poonch-G4,Antioxidant Activity (%),55.5,55.45705841778819,4.29e-02
+Table 3,25,Poonch-G5,Antioxidant Activity (%),51.5,51.51029115574643,-1.03e-02
+Table 3,26,Poonch-G6,Antioxidant Activity (%),50.7,50.69360127009472,6.40e-03
+Table 3,27,Poonch-G7,Antioxidant Activity (%),78.8,78.76090635796916,3.91e-02
+Table 3,28,Poonch-G8,Antioxidant Activity (%),56.4,56.434262399670274,-3.43e-02
+Table 3,29,Poonch-G9,Antioxidant Activity (%),75.6,75.64379237431885,-4.38e-02
+Table 3,30,Poonch-G10,Antioxidant Activity (%),65.6,65.59883710089463,1.16e-03
+Table 3,31,Poonch-G11,Antioxidant Activity (%),71.9,71.90023518635346,-2.35e-04
+Table 3,32,Poonch-G12,Antioxidant Activity (%),60.7,60.651528084549895,4.85e-02
+Table 3,33,Poonch-G13,Antioxidant Activity (%),63.5,63.510799558114826,-1.08e-02
+Table 3,34,Poonch-G14,Antioxidant Activity (%),60.3,60.261931212026255,3.81e-02
+Table 3,35,Poonch-G15,Antioxidant Activity (%),48.8,48.81685503022471,-1.69e-02
+Table 3,36,Rajouri-G1,Antioxidant Activity (%),69.1,69.11440643756795,-1.44e-02
+Table 3,37,Rajouri-G2,Antioxidant Activity (%),52.1,52.109735953972944,-9.74e-03
+Table 3,38,Rajouri-G3,Antioxidant Activity (%),42.2,42.23616470761097,-3.62e-02
+Table 3,39,Rajouri-G4,Antioxidant Activity (%),66.2,66.15068339242596,4.93e-02
+Table 3,40,Rajouri-G5,Antioxidant Activity (%),48.1,48.118761157171384,-1.88e-02
+Table 3,41,Rajouri-G6,Antioxidant Activity (%),77.5,77.5076554975872,-7.66e-03
+Table 3,42,Rajouri-G7,Antioxidant Activity (%),78,78.02625021459961,-2.63e-02
+Table 3,43,Rajouri-G8,Antioxidant Activity (%),76.5,76.52227902348727,-2.23e-02
+Table 3,44,Rajouri-G9,Antioxidant Activity (%),55.6,55.551109959834605,4.89e-02
+Table 3,45,Rajouri-G10,Antioxidant Activity (%),41.9,41.895079736361396,4.92e-03
+Table 3,46,Rajouri-G11,Antioxidant Activity (%),77,77.04026465962743,-4.03e-02
+Table 3,47,Rajouri-G12,Antioxidant Activity (%),57.8,57.785089710216596,1.49e-02
+Table 3,48,Rajouri-G13,Antioxidant Activity (%),78.5,78.51621053318127,-1.62e-02
+Table 3,49,Rajouri-G14,Antioxidant Activity (%),78.4,78.39936911793623,6.31e-04
+Table 3,50,Rajouri-G15,Antioxidant Activity (%),74.1,74.14086403549337,-4.09e-02
+Table 3,1,Ramban-G1,Crude Protein (%),6.5,6.490024017175763,9.98e-03
+Table 3,2,Ramban-G2,Crude Protein (%),7,6.9795277344503965,2.05e-02
+Table 3,3,Ramban-G3,Crude Protein (%),9.5,9.496138026191028,3.86e-03
+Table 3,4,Ramban-G4,Crude Protein (%),6.6,6.6113788278439,-1.14e-02
+Table 3,5,Ramban-G5,Crude Protein (%),5.8,5.8152608321049,-1.53e-02
+Table 3,6,Ramban-G6,Crude Protein (%),7.9,7.906726817275091,-6.73e-03
+Table 3,7,Ramban-G7,Crude Protein (%),10,9.955235780468218,4.48e-02
+Table 3,8,Ramban-G8,Crude Protein (%),8.7,8.658560902044854,4.14e-02
+Table 3,9,Ramban-G9,Crude Protein (%),8,7.978330318482572,2.17e-02
+Table 3,10,Ramban-G10,Crude Protein (%),5.4,5.42475306636215,-2.48e-02
+Table 3,11,Ramban-G11,Crude Protein (%),8.2,8.221039024175518,-2.10e-02
+Table 3,12,Ramban-G12,Crude Protein (%),10.2,10.246290790563023,-4.63e-02
+Table 3,13,Ramban-G13,Crude Protein (%),5.7,5.65645368227723,4.35e-02
+Table 3,14,Ramban-G14,Crude Protein (%),7.7,7.698980122764179,1.02e-03
+Table 3,15,Ramban-G15,Crude Protein (%),9.6,9.63781458841096,-3.78e-02
+Table 3,16,Ramban-G16,Crude Protein (%),8.9,8.900150535872704,-1.51e-04
+Table 3,17,Ramban-G17,Crude Protein (%),8.7,8.663885001374448,3.61e-02
+Table 3,18,Ramban-G18,Crude Protein (%),8.7,8.69341405353039,6.59e-03
+Table 3,19,Ramban-G19,Crude Protein (%),6.8,6.841252216586678,-4.13e-02
+Table 3,20,Ramban-G20,Crude Protein (%),6.5,6.485395959028264,1.46e-02
+Table 3,21,Poonch-G1,Crude Protein (%),9.3,9.270550239583974,2.94e-02
+Table 3,22,Poonch-G2,Crude Protein (%),9.3,9.274612331267576,2.54e-02
+Table 3,23,Poonch-G3,Crude Protein (%),9.,9.58219052033256,-5.82e-01
+Table 3,24,Poonch-G4,Crude Protein (%),9.8,9.831498983804945,-3.15e-02
+Table 3,25,Poonch-G5,Crude Protein (%),7.7,7.661248953849064,3.88e-02
+Table 3,26,Poonch-G6,Crude Protein (%),7.6,7.608187991310878,-8.19e-03
+Table 3,27,Poonch-G7,Crude Protein (%),9.2,9.210793966420587,-1.08e-02
+Table 3,28,Poonch-G8,Crude Protein (%),8.4,8.409805226199932,-9.81e-03
+Table 3,29,Poonch-G9,Crude Protein (%),8.7,8.690621137191599,9.38e-03
+Table 3,30,Poonch-G10,Crude Protein (%),9.2,9.197280414954946,2.72e-03
+Table 3,31,Poonch-G11,Crude Protein (%),9.7,9.70602884581486,-6.03e-03
+Table 3,32,Poonch-G12,Crude Protein (%),6.7,6.725173846998294,-2.52e-02
+Table 3,33,Poonch-G13,Crude Protein (%),6.9,6.928147944255699,-2.81e-02
+Table 3,34,Poonch-G14,Crude Protein (%),5.4,5.407502475140693,-7.50e-03
+Table 3,35,Poonch-G15,Crude Protein (%),8,8.02271276137934,-2.27e-02
+Table 3,36,Rajouri-G1,Crude Protein (%),5.1,5.094088278502408,5.91e-03
+Table 3,37,Rajouri-G2,Crude Protein (%),7.4,7.414229297915286,-1.42e-02
+Table 3,38,Rajouri-G3,Crude Protein (%),7.8,7.830281027420915,-3.03e-02
+Table 3,39,Rajouri-G4,Crude Protein (%),6.4,6.447322761492736,-4.73e-02
+Table 3,40,Rajouri-G5,Crude Protein (%),8.1,8.090499607072658,9.50e-03
+Table 3,41,Rajouri-G6,Crude Protein (%),5.1,5.064701349670868,3.53e-02
+Table 3,42,Rajouri-G7,Crude Protein (%),5.1,5.101680219245758,-1.68e-03
+Table 3,43,Rajouri-G8,Crude Protein (%),9.3,9.342043027562156,-4.20e-02
+Table 3,44,Rajouri-G9,Crude Protein (%),6.8,6.84502946362082,-4.50e-02
+Table 3,45,Rajouri-G10,Crude Protein (%),5.6,5.586126768320178,1.39e-02
+Table 3,46,Rajouri-G11,Crude Protein (%),7.7,7.720113604295944,-2.01e-02
+Table 3,47,Rajouri-G12,Crude Protein (%),9.1,9.057965186732499,4.20e-02
+Table 3,48,Rajouri-G13,Crude Protein (%),6.1,6.065433548482954,3.46e-02
+Table 3,49,Rajouri-G14,Crude Protein (%),8.3,8.263608569422601,3.64e-02
+Table 3,50,Rajouri-G15,Crude Protein (%),5.4,5.360876310966348,3.91e-02
+Table 4,1,Ramban-G1,Calcium (mg/100g),174.7,174.6629883345644,3.70e-02
+Table 4,2,Ramban-G2,Calcium (mg/100g),205.4,205.37307253164852,2.69e-02
+Table 4,3,Ramban-G3,Calcium (mg/100g),193.7,193.7152770985479,-1.53e-02
+Table 4,4,Ramban-G4,Calcium (mg/100g),186.6,186.60849720770204,-8.50e-03
+Table 4,5,Ramban-G5,Calcium (mg/100g),163,163.01579353558185,-1.58e-02
+Table 4,6,Ramban-G6,Calcium (mg/100g),163,163.0145079339196,-1.45e-02
+Table 4,7,Ramban-G7,Calcium (mg/100g),157.8,157.79585652856503,4.14e-03
+Table 4,8,Ramban-G8,Calcium (mg/100g),200.9,200.86718856980406,3.28e-02
+Table 4,9,Ramban-G9,Calcium (mg/100g),186.7,186.73943012591303,-3.94e-02
+Table 4,10,Ramban-G10,Calcium (mg/100g),192.4,192.44026839652923,-4.03e-02
+Table 4,11,Ramban-G11,Calcium (mg/100g),155.8,155.79715354596627,2.85e-03
+Table 4,12,Ramban-G12,Calcium (mg/100g),206.4,206.3961951202343,3.80e-03
+Table 4,13,Ramban-G13,Calcium (mg/100g),199.1,199.06919275466248,3.08e-02
+Table 4,14,Ramban-G14,Calcium (mg/100g),166,166.01767459915212,-1.77e-02
+Table 4,15,Ramban-G15,Calcium (mg/100g),164.4,164.39127075213844,8.73e-03
+Table 4,16,Ramban-G16,Calcium (mg/100g),164.5,164.47546037518802,2.45e-02
+Table 4,17,Ramban-G17,Calcium (mg/100g),170.9,170.91611154974336,-1.61e-02
+Table 4,18,Ramban-G18,Calcium (mg/100g),182.7,182.66951780599828,3.05e-02
+Table 4,19,Ramban-G19,Calcium (mg/100g),177.7,177.72266949362478,-2.27e-02
+Table 4,20,Ramban-G20,Calcium (mg/100g),170.2,170.22251317255564,-2.25e-02
+Table 4,21,Poonch-G1,Calcium (mg/100g),187.3,187.31175928870283,-1.18e-02
+Table 4,22,Poonch-G2,Calcium (mg/100g),162.1,162.1350227727538,-3.50e-02
+Table 4,23,Poonch-G3,Calcium (mg/100g),170.3,170.27130976692712,2.87e-02
+Table 4,24,Poonch-G4,Calcium (mg/100g),174.2,174.22708624755376,-2.71e-02
+Table 4,25,Poonch-G5,Calcium (mg/100g),179,179.008530158768,-8.53e-03
+Table 4,26,Poonch-G6,Calcium (mg/100g),196.5,196.5498787422476,-4.99e-02
+Table 4,27,Poonch-G7,Calcium (mg/100g),165.3,165.34261258904056,-4.26e-02
+Table 4,28,Poonch-G8,Calcium (mg/100g),182.1,182.1086955674455,-8.70e-03
+Table 4,29,Poonch-G9,Calcium (mg/100g),186.3,186.27569652034686,2.43e-02
+Table 4,30,Poonch-G10,Calcium (mg/100g),157.2,157.17580699797585,2.42e-02
+Table 4,31,Poonch-G11,Calcium (mg/100g),187.1,187.08214060634666,1.79e-02
+Table 4,32,Poonch-G12,Calcium (mg/100g),163.8,163.78893579253264,1.11e-02
+Table 4,33,Poonch-G13,Calcium (mg/100g),158.2,158.1672499061154,3.28e-02
+Table 4,34,Poonch-G14,Calcium (mg/100g),205.3,205.27559913560265,2.44e-02
+Table 4,35,Poonch-G15,Calcium (mg/100g),206.2,206.16818736287402,3.18e-02
+Table 4,36,Rajouri-G1,Calcium (mg/100g),197.8,197.7875786546074,1.24e-02
+Table 4,37,Rajouri-G2,Calcium (mg/100g),170.9,170.93591389694066,-3.59e-02
+Table 4,38,Rajouri-G3,Calcium (mg/100g),159.9,159.90592367654025,-5.92e-03
+Table 4,39,Rajouri-G4,Calcium (mg/100g),191.2,191.16962031309797,3.04e-02
+Table 4,40,Rajouri-G5,Calcium (mg/100g),178.2,178.16012791632073,3.99e-02
+Table 4,41,Rajouri-G6,Calcium (mg/100g),161.2,161.2046379172267,-4.64e-03
+Table 4,42,Rajouri-G7,Calcium (mg/100g),181.1,181.0929293089307,7.07e-03
+Table 4,43,Rajouri-G8,Calcium (mg/100g),156.5,156.53290817544112,-3.29e-02
+Table 4,44,Rajouri-G9,Calcium (mg/100g),203.2,203.16677743079907,3.32e-02
+Table 4,45,Rajouri-G10,Calcium (mg/100g),168.5,168.4929730192809,7.03e-03
+Table 4,46,Rajouri-G11,Calcium (mg/100g),190,190.01243775606724,-1.24e-02
+Table 4,47,Rajouri-G12,Calcium (mg/100g),171.3,171.3142003555656,-1.42e-02
+Table 4,48,Rajouri-G13,Calcium (mg/100g),182.4,182.41962552877732,-1.96e-02
+Table 4,49,Rajouri-G14,Calcium (mg/100g),183.8,183.8396578889968,-3.97e-02
+Table 4,50,Rajouri-G15,Calcium (mg/100g),164.6,164.55274247951058,4.73e-02
+Table 4,1,Ramban-G1,Potassium (mg/100 g),786.5,786.5100253115029,-1.00e-02
+Table 4,2,Ramban-G2,Potassium (mg/100 g),751.4,751.4114746166812,-1.15e-02
+Table 4,3,Ramban-G3,Potassium (mg/100 g),781.1,781.0795589523361,2.04e-02
+Table 4,4,Ramban-G4,Potassium (mg/100 g),773,773.0163367521907,-1.63e-02
+Table 4,5,Ramban-G5,Potassium (mg/100 g),719.4,719.4209461754009,-2.09e-02
+Table 4,6,Ramban-G6,Potassium (mg/100 g),777.9,777.8982994216726,1.70e-03
+Table 4,7,Ramban-G7,Potassium (mg/100 g),627.5,627.4728966203714,2.71e-02
+Table 4,8,Ramban-G8,Potassium (mg/100 g),646.9,646.8749066666558,2.51e-02
+Table 4,9,Ramban-G9,Potassium (mg/100 g),619.7,619.6635256483521,3.65e-02
+Table 4,10,Ramban-G10,Potassium (mg/100 g),670.2,670.2221247027692,-2.21e-02
+Table 4,11,Ramban-G11,Potassium (mg/100 g),681.7,681.6562507889515,4.37e-02
+Table 4,12,Ramban-G12,Potassium (mg/100 g),660.5,660.4785002351882,2.15e-02
+Table 4,13,Ramban-G13,Potassium (mg/100 g),761.1,761.0871204019232,1.29e-02
+Table 4,14,Ramban-G14,Potassium (mg/100 g),675.9,675.8939754681928,6.02e-03
+Table 4,15,Ramban-G15,Potassium (mg/100 g),662.2,662.2086789985722,-8.68e-03
+Table 4,16,Ramban-G16,Potassium (mg/100 g),709.5,709.4566430100639,4.34e-02
+Table 4,17,Ramban-G17,Potassium (mg/100 g),636.9,636.9368226079447,-3.68e-02
+Table 4,18,Ramban-G18,Potassium (mg/100 g),756.3,756.2965550261042,3.44e-03
+Table 4,19,Ramban-G19,Potassium (mg/100 g),625,624.9563911841987,4.36e-02
+Table 4,20,Ramban-G20,Potassium (mg/100 g),789.6,789.6330920563934,-3.31e-02
+Table 4,21,Poonch-G1,Potassium (mg/100 g),750.9,750.8901808580467,9.82e-03
+Table 4,22,Poonch-G2,Potassium (mg/100 g),647.4,647.3681805169181,3.18e-02
+Table 4,23,Poonch-G3,Potassium (mg/100 g),612.5,612.4967421408103,3.26e-03
+Table 4,24,Poonch-G4,Potassium (mg/100 g),758.7,758.6907878360976,9.21e-03
+Table 4,25,Poonch-G5,Potassium (mg/100 g),739.1,739.0877505644949,1.22e-02
+Table 4,26,Poonch-G6,Potassium (mg/100 g),743.1,743.0857938313982,1.42e-02
+Table 4,27,Poonch-G7,Potassium (mg/100 g),750.7,750.7142975768132,-1.43e-02
+Table 4,28,Poonch-G8,Potassium (mg/100 g),624.9,624.8650596380033,3.49e-02
+Table 4,29,Poonch-G9,Potassium (mg/100 g),676.2,676.2030640022413,-3.06e-03
+Table 4,30,Poonch-G10,Potassium (mg/100 g),632.4,632.4143652442859,-1.44e-02
+Table 4,31,Poonch-G11,Potassium (mg/100 g),767.3,767.2901683705446,9.83e-03
+Table 4,32,Poonch-G12,Potassium (mg/100 g),724,724.0053118923743,-5.31e-03
+Table 4,33,Poonch-G13,Potassium (mg/100 g),671.2,671.2270934859032,-2.71e-02
+Table 4,34,Poonch-G14,Potassium (mg/100 g),623,622.9722822266273,2.77e-02
+Table 4,35,Poonch-G15,Potassium (mg/100 g),667.6,667.632309069677,-3.23e-02
+Table 4,36,Rajouri-G1,Potassium (mg/100 g),670.2,670.1955896258279,4.41e-03
+Table 4,37,Rajouri-G2,Potassium (mg/100 g),743.2,743.1939151900206,6.08e-03
+Table 4,38,Rajouri-G3,Potassium (mg/100 g),726.6,726.579123579616,2.09e-02
+Table 4,39,Rajouri-G4,Potassium (mg/100 g),771.6,771.641900035027,-4.19e-02
+Table 4,40,Rajouri-G5,Potassium (mg/100 g),696.7,696.7347939917319,-3.48e-02
+Table 4,41,Rajouri-G6,Potassium (mg/100 g),633.1,633.0867613918634,1.32e-02
+Table 4,42,Rajouri-G7,Potassium (mg/100 g),740.2,740.2406840937506,-4.07e-02
+Table 4,43,Rajouri-G8,Potassium (mg/100 g),748.8,748.82170127535,-2.17e-02
+Table 4,44,Rajouri-G9,Potassium (mg/100 g),712.8,712.8105341612941,-1.05e-02
+Table 4,45,Rajouri-G10,Potassium (mg/100 g),750.7,750.6595759817983,4.04e-02
+Table 4,46,Rajouri-G11,Potassium (mg/100 g),700.6,700.6301051437725,-3.01e-02
+Table 4,47,Rajouri-G12,Potassium (mg/100 g),705.9,705.85327570345,4.67e-02
+Table 4,48,Rajouri-G13,Potassium (mg/100 g),688.7,688.6711538137182,2.88e-02
+Table 4,49,Rajouri-G14,Potassium (mg/100 g),616.1,616.0881523773091,1.18e-02
+Table 4,50,Rajouri-G15,Potassium (mg/100 g),631,630.9744025722914,2.56e-02
+Table 4,1,Ramban-G1,Magnesium (mg/100 g),98.7,98.68116398762365,1.88e-02
+Table 4,2,Ramban-G2,Magnesium (mg/100 g),119.5,119.49251814747404,7.48e-03
+Table 4,3,Ramban-G3,Magnesium (mg/100 g),108.4,108.41384574902563,-1.38e-02
+Table 4,4,Ramban-G4,Magnesium (mg/100 g),115.1,115.09483177606577,5.17e-03
+Table 4,5,Ramban-G5,Magnesium (mg/100 g),128.8,128.8202867030576,-2.03e-02
+Table 4,6,Ramban-G6,Magnesium (mg/100 g),106.2,106.17565268272129,2.43e-02
+Table 4,7,Ramban-G7,Magnesium (mg/100 g),111.7,111.71717255242567,-1.72e-02
+Table 4,8,Ramban-G8,Magnesium (mg/100 g),123.6,123.59095916588088,9.04e-03
+Table 4,9,Ramban-G9,Magnesium (mg/100 g),105.5,105.4706568929118,2.93e-02
+Table 4,10,Ramban-G10,Magnesium (mg/100 g),100.2,100.24810889811047,-4.81e-02
+Table 4,11,Ramban-G11,Magnesium (mg/100 g),107.6,107.56744998023362,3.26e-02
+Table 4,12,Ramban-G12,Magnesium (mg/100 g),103.1,103.14601228153775,-4.60e-02
+Table 4,13,Ramban-G13,Magnesium (mg/100 g),129.6,129.58159924058452,1.84e-02
+Table 4,14,Ramban-G14,Magnesium (mg/100 g),125.4,125.39934105701595,6.59e-04
+Table 4,15,Ramban-G15,Magnesium (mg/100 g),119.4,119.38908922395856,1.09e-02
+Table 4,16,Ramban-G16,Magnesium (mg/100 g),127.6,127.57824430245749,2.18e-02
+Table 4,17,Ramban-G17,Magnesium (mg/100 g),125.2,125.24631944532953,-4.63e-02
+Table 4,18,Ramban-G18,Magnesium (mg/100 g),104,104.01801002567963,-1.80e-02
+Table 4,19,Ramban-G19,Magnesium (mg/100 g),128.3,128.30402954805524,-4.03e-03
+Table 4,20,Ramban-G20,Magnesium (mg/100 g),116.2,116.15337312189838,4.66e-02
+Table 4,21,Poonch-G1,Magnesium (mg/100 g),125.4,125.37594133764375,2.41e-02
+Table 4,22,Poonch-G2,Magnesium (mg/100 g),128.4,128.42554071736816,-2.55e-02
+Table 4,23,Poonch-G3,Magnesium (mg/100 g),108.5,108.5393195390321,-3.93e-02
+Table 4,24,Poonch-G4,Magnesium (mg/100 g),101.4,101.38578620375208,1.42e-02
+Table 4,25,Poonch-G5,Magnesium (mg/100 g),105.4,105.4409695914428,-4.10e-02
+Table 4,26,Poonch-G6,Magnesium (mg/100 g),112.3,112.29250792874322,7.49e-03
+Table 4,27,Poonch-G7,Magnesium (mg/100 g),125.7,125.73970794773376,-3.97e-02
+Table 4,28,Poonch-G8,Magnesium (mg/100 g),127.2,127.2091320640182,-9.13e-03
+Table 4,29,Poonch-G9,Magnesium (mg/100 g),97.8,97.83915329027296,-3.92e-02
+Table 4,30,Poonch-G10,Magnesium (mg/100 g),115.2,115.16970720866826,3.03e-02
+Table 4,31,Poonch-G11,Magnesium (mg/100 g),112,111.958938508318,4.11e-02
+Table 4,32,Poonch-G12,Magnesium (mg/100 g),105.2,105.24050868019312,-4.05e-02
+Table 4,33,Poonch-G13,Magnesium (mg/100 g),101.7,101.72336863627868,-2.34e-02
+Table 4,34,Poonch-G14,Magnesium (mg/100 g),109.2,109.2139618962848,-1.40e-02
+Table 4,35,Poonch-G15,Magnesium (mg/100 g),130,130.03609381459066,-3.61e-02
+Table 4,36,Rajouri-G1,Magnesium (mg/100 g),108.7,108.71818086151397,-1.82e-02
+Table 4,37,Rajouri-G2,Magnesium (mg/100 g),115.4,115.44639738797179,-4.64e-02
+Table 4,38,Rajouri-G3,Magnesium (mg/100 g),121.8,121.78385218599412,1.61e-02
+Table 4,39,Rajouri-G4,Magnesium (mg/100 g),110.1,110.1088583218477,-8.86e-03
+Table 4,40,Rajouri-G5,Magnesium (mg/100 g),131,131.02930364560103,-2.93e-02
+Table 4,41,Rajouri-G6,Magnesium (mg/100 g),130.7,130.70818694600862,-8.19e-03
+Table 4,42,Rajouri-G7,Magnesium (mg/100 g),106.3,106.26131097639252,3.87e-02
+Table 4,43,Rajouri-G8,Magnesium (mg/100 g),114.7,114.70534860269805,-5.35e-03
+Table 4,44,Rajouri-G9,Magnesium (mg/100 g),108,107.95021385769687,4.98e-02
+Table 4,45,Rajouri-G10,Magnesium (mg/100 g),107.4,107.39851300658488,1.49e-03
+Table 4,46,Rajouri-G11,Magnesium (mg/100 g),98.9,98.86891098899592,3.11e-02
+Table 4,47,Rajouri-G12,Magnesium (mg/100 g),118.6,118.56901308890845,3.10e-02
+Table 4,48,Rajouri-G13,Magnesium (mg/100 g),114.9,114.89215839907283,7.84e-03
+Table 4,49,Rajouri-G14,Magnesium (mg/100 g),99.4,99.37086904299963,2.91e-02
+Table 4,50,Rajouri-G15,Magnesium (mg/100 g),107.2,107.18543836973943,1.46e-02
+Table 4,1,Ramban-G1,Sodium (mg/100 g),22.3,22.314716721059945,-1.47e-02
+Table 4,2,Ramban-G2,Sodium (mg/100 g),19.5,19.506159940801282,-6.16e-03
+Table 4,3,Ramban-G3,Sodium (mg/100 g),19.1,19.108558462783137,-8.56e-03
+Table 4,4,Ramban-G4,Sodium (mg/100 g),20.6,20.555701593165765,4.43e-02
+Table 4,5,Ramban-G5,Sodium (mg/100 g),22.6,22.639731907264522,-3.97e-02
+Table 4,6,Ramban-G6,Sodium (mg/100 g),19.5,19.516632140348303,-1.66e-02
+Table 4,7,Ramban-G7,Sodium (mg/100 g),21.3,21.322969299104688,-2.30e-02
+Table 4,8,Ramban-G8,Sodium (mg/100 g),21.7,21.698802384380613,1.20e-03
+Table 4,9,Ramban-G9,Sodium (mg/100 g),19.5,19.498077684768077,1.92e-03
+Table 4,10,Ramban-G10,Sodium (mg/100 g),21.6,21.55850866416981,4.15e-02
+Table 4,11,Ramban-G11,Sodium (mg/100 g),20,20.044689157420862,-4.47e-02
+Table 4,12,Ramban-G12,Sodium (mg/100 g),21.2,21.155684488493034,4.43e-02
+Table 4,13,Ramban-G13,Sodium (mg/100 g),21.2,21.160824785195757,3.92e-02
+Table 4,14,Ramban-G14,Sodium (mg/100 g),20.8,20.750253673113985,4.97e-02
+Table 4,15,Ramban-G15,Sodium (mg/100 g),18.9,18.879217034228514,2.08e-02
+Table 4,16,Ramban-G16,Sodium (mg/100 g),22,22.0082704814748,-8.27e-03
+Table 4,17,Ramban-G17,Sodium (mg/100 g),19.8,19.84727627288129,-4.73e-02
+Table 4,18,Ramban-G18,Sodium (mg/100 g),19.3,19.283377743679388,1.66e-02
+Table 4,19,Ramban-G19,Sodium (mg/100 g),18.7,18.67125559453001,2.87e-02
+Table 4,20,Ramban-G20,Sodium (mg/100 g),21,20.981750361390617,1.82e-02
+Table 4,21,Poonch-G1,Sodium (mg/100 g),21.3,21.345770319737586,-4.58e-02
+Table 4,22,Poonch-G2,Sodium (mg/100 g),18.6,18.569668881496995,3.03e-02
+Table 4,23,Poonch-G3,Sodium (mg/100 g),20.7,20.650790844856978,4.92e-02
+Table 4,24,Poonch-G4,Sodium (mg/100 g),19.5,19.45128225583134,4.87e-02
+Table 4,25,Poonch-G5,Sodium (mg/100 g),21.2,21.20972571971969,-9.73e-03
+Table 4,26,Poonch-G6,Sodium (mg/100 g),19.2,19.232339001820964,-3.23e-02
+Table 4,27,Poonch-G7,Sodium (mg/100 g),21.4,21.401938500030358,-1.94e-03
+Table 4,28,Poonch-G8,Sodium (mg/100 g),20.1,20.124288454462256,-2.43e-02
+Table 4,29,Poonch-G9,Sodium (mg/100 g),22.4,22.434265952694282,-3.43e-02
+Table 4,30,Poonch-G10,Sodium (mg/100 g),19.1,19.077587965413173,2.24e-02
+Table 4,31,Poonch-G11,Sodium (mg/100 g),19.9,19.932478674411087,-3.25e-02
+Table 4,32,Poonch-G12,Sodium (mg/100 g),19,18.976588789210474,2.34e-02
+Table 4,33,Poonch-G13,Sodium (mg/100 g),22.4,22.383713196769964,1.63e-02
+Table 4,34,Poonch-G14,Sodium (mg/100 g),22.2,22.18482528420012,1.52e-02
+Table 4,35,Poonch-G15,Sodium (mg/100 g),19.6,19.583354836403654,1.66e-02
+Table 4,36,Rajouri-G1,Sodium (mg/100 g),21.3,21.27193299334355,2.81e-02
+Table 4,37,Rajouri-G2,Sodium (mg/100 g),21.9,21.932333240845107,-3.23e-02
+Table 4,38,Rajouri-G3,Sodium (mg/100 g),20.8,20.83184340871774,-3.18e-02
+Table 4,39,Rajouri-G4,Sodium (mg/100 g),20.7,20.724532429095227,-2.45e-02
+Table 4,40,Rajouri-G5,Sodium (mg/100 g),19.5,19.515779621781896,-1.58e-02
+Table 4,41,Rajouri-G6,Sodium (mg/100 g),18.9,18.891031624784777,8.97e-03
+Table 4,42,Rajouri-G7,Sodium (mg/100 g),22.3,22.268306183403972,3.17e-02
+Table 4,43,Rajouri-G8,Sodium (mg/100 g),22.3,22.28175584008599,1.82e-02
+Table 4,44,Rajouri-G9,Sodium (mg/100 g),21.2,21.159026120547725,4.10e-02
+Table 4,45,Rajouri-G10,Sodium (mg/100 g),19.9,19.923925122404544,-2.39e-02
+Table 4,46,Rajouri-G11,Sodium (mg/100 g),20,19.966680213373177,3.33e-02
+Table 4,47,Rajouri-G12,Sodium (mg/100 g),21.5,21.549013851255005,-4.90e-02
+Table 4,48,Rajouri-G13,Sodium (mg/100 g),22.3,22.267863091800823,3.21e-02
+Table 4,49,Rajouri-G14,Sodium (mg/100 g),22.2,22.22576298191349,-2.58e-02
+Table 4,50,Rajouri-G15,Sodium (mg/100 g),21.8,21.77547729260202,2.45e-02
+Table 4,1,Ramban-G1,Phosphorus (mg/100 g),151.6,151.56925255848182,3.07e-02
+Table 4,2,Ramban-G2,Phosphorus (mg/100 g),126,125.96202439327274,3.80e-02
+Table 4,3,Ramban-G3,Phosphorus (mg/100 g),129.5,129.51875797694277,-1.88e-02
+Table 4,4,Ramban-G4,Phosphorus (mg/100 g),163.3,163.34363725339293,-4.36e-02
+Table 4,5,Ramban-G5,Phosphorus (mg/100 g),149.9,149.93509383837517,-3.51e-02
+Table 4,6,Ramban-G6,Phosphorus (mg/100 g),122.5,122.5221446692033,-2.21e-02
+Table 4,7,Ramban-G7,Phosphorus (mg/100 g),126.8,126.75754381755087,4.25e-02
+Table 4,8,Ramban-G8,Phosphorus (mg/100 g),152.6,152.55473120205977,4.53e-02
+Table 4,9,Ramban-G9,Phosphorus (mg/100 g),122.3,122.33232669854144,-3.23e-02
+Table 4,10,Ramban-G10,Phosphorus (mg/100 g),129.5,129.4810895600632,1.89e-02
+Table 4,11,Ramban-G11,Phosphorus (mg/100 g),147.3,147.2868809319263,1.31e-02
+Table 4,12,Ramban-G12,Phosphorus (mg/100 g),153.9,153.85798957409463,4.20e-02
+Table 4,13,Ramban-G13,Phosphorus (mg/100 g),152,152.02502181116935,-2.50e-02
+Table 4,14,Ramban-G14,Phosphorus (mg/100 g),132.4,132.3939613042397,6.04e-03
+Table 4,15,Ramban-G15,Phosphorus (mg/100 g),154.8,154.78902625985188,1.10e-02
+Table 4,16,Ramban-G16,Phosphorus (mg/100 g),133,132.9897331161031,1.03e-02
+Table 4,17,Ramban-G17,Phosphorus (mg/100 g),137,137.0358461455104,-3.58e-02
+Table 4,18,Ramban-G18,Phosphorus (mg/100 g),156.4,156.36395549491732,3.60e-02
+Table 4,19,Ramban-G19,Phosphorus (mg/100 g),151.9,151.91815006626715,-1.82e-02
+Table 4,20,Ramban-G20,Phosphorus (mg/100 g),161.1,161.07935454168276,2.06e-02
+Table 4,21,Poonch-G1,Phosphorus (mg/100 g),152.3,152.28443175658575,1.56e-02
+Table 4,22,Poonch-G2,Phosphorus (mg/100 g),148.2,148.18536489309815,1.46e-02
+Table 4,23,Poonch-G3,Phosphorus (mg/100 g),126.4,126.39967184330943,3.28e-04
+Table 4,24,Poonch-G4,Phosphorus (mg/100 g),139,138.978155360428,2.18e-02
+Table 4,25,Poonch-G5,Phosphorus (mg/100 g),134.3,134.2727886765912,2.72e-02
+Table 4,26,Poonch-G6,Phosphorus (mg/100 g),133.3,133.29912463109994,8.75e-04
+Table 4,27,Poonch-G7,Phosphorus (mg/100 g),166.8,166.76118446313725,3.88e-02
+Table 4,28,Poonch-G8,Phosphorus (mg/100 g),140.1,140.1431855622043,-4.32e-02
+Table 4,29,Poonch-G9,Phosphorus (mg/100 g),163,163.0449368826295,-4.49e-02
+Table 4,30,Poonch-G10,Phosphorus (mg/100 g),151.1,151.06926293327436,3.07e-02
+Table 4,31,Poonch-G11,Phosphorus (mg/100 g),158.6,158.58183883256166,1.82e-02
+Table 4,32,Poonch-G12,Phosphorus (mg/100 g),145.2,145.17104257352833,2.90e-02
+Table 4,33,Poonch-G13,Phosphorus (mg/100 g),148.6,148.57988830434988,2.01e-02
+Table 4,34,Poonch-G14,Phosphorus (mg/100 g),144.7,144.70656214628585,-6.56e-03
+Table 4,35,Poonch-G15,Phosphorus (mg/100 g),131.1,131.06165313993023,3.83e-02
+Table 4,36,Rajouri-G1,Phosphorus (mg/100 g),155.3,155.2605520905031,3.94e-02
+Table 4,37,Rajouri-G2,Phosphorus (mg/100 g),135,134.9874514360353,1.25e-02
+Table 4,38,Rajouri-G3,Phosphorus (mg/100 g),123.2,123.21610285920373,-1.61e-02
+Table 4,39,Rajouri-G4,Phosphorus (mg/100 g),151.7,151.72717838213902,-2.72e-02
+Table 4,40,Rajouri-G5,Phosphorus (mg/100 g),130.2,130.22938018478354,-2.94e-02
+Table 4,41,Rajouri-G6,Phosphorus (mg/100 g),165.3,165.26704902179875,3.30e-02
+Table 4,42,Rajouri-G7,Phosphorus (mg/100 g),165.9,165.88532168441876,1.47e-02
+Table 4,43,Rajouri-G8,Phosphorus (mg/100 g),164.1,164.0922755111186,7.72e-03
+Table 4,44,Rajouri-G9,Phosphorus (mg/100 g),139.1,139.0902843417249,9.72e-03
+Table 4,45,Rajouri-G10,Phosphorus (mg/100 g),122.8,122.80945869867502,-9.46e-03
+Table 4,46,Rajouri-G11,Phosphorus (mg/100 g),164.7,164.7098220227766,-9.82e-03
+Table 4,47,Rajouri-G12,Phosphorus (mg/100 g),141.8,141.75365240776472,4.63e-02
+Table 4,48,Rajouri-G13,Phosphorus (mg/100 g),166.5,166.46945619410442,3.05e-02
+Table 4,49,Rajouri-G14,Phosphorus (mg/100 g),166.3,166.3301569483967,-3.02e-02
+Table 4,50,Rajouri-G15,Phosphorus (mg/100 g),161.3,161.25313400595184,4.69e-02
+Table 4,1,Ramban-G1,Iron (mg/100g),8.3,8.312791565415715,-1.28e-02
+Table 4,2,Ramban-G2,Iron (mg/100g),8.6,8.593802958665968,6.20e-03
+Table 4,3,Ramban-G3,Iron (mg/100g),10,10.038523681702257,-3.85e-02
+Table 4,4,Ramban-G4,Iron (mg/100g),8.4,8.38245821598446,1.75e-02
+Table 4,5,Ramban-G5,Iron (mg/100g),7.9,7.925427514726887,-2.54e-02
+Table 4,6,Ramban-G6,Iron (mg/100g),9.1,9.126083913620885,-2.61e-02
+Table 4,7,Ramban-G7,Iron (mg/100g),10.3,10.30207979989842,-2.08e-03
+Table 4,8,Ramban-G8,Iron (mg/100g),9.6,9.557692369692417,4.23e-02
+Table 4,9,Ramban-G9,Iron (mg/100g),9.2,9.16718962727703,3.28e-02
+Table 4,10,Ramban-G10,Iron (mg/100g),7.7,7.701247130689382,-1.25e-03
+Table 4,11,Ramban-G11,Iron (mg/100g),9.3,9.306522402767426,-6.52e-03
+Table 4,12,Ramban-G12,Iron (mg/100g),10.5,10.469166935323216,3.08e-02
+Table 4,13,Ramban-G13,Iron (mg/100g),7.8,7.834260447233225,-3.43e-02
+Table 4,14,Ramban-G14,Iron (mg/100g),9,9.006821922327584,-6.82e-03
+Table 4,15,Ramban-G15,Iron (mg/100g),10.1,10.119856522976661,-1.99e-02
+Table 4,16,Ramban-G16,Iron (mg/100g),9.7,9.696382715038034,3.62e-03
+Table 4,17,Ramban-G17,Iron (mg/100g),9.6,9.560748797085331,3.93e-02
+Table 4,18,Ramban-G18,Iron (mg/100g),9.6,9.577700660360039,2.23e-02
+Table 4,19,Ramban-G19,Iron (mg/100g),8.5,8.51442256878124,-1.44e-02
+Table 4,20,Ramban-G20,Iron (mg/100g),8.3,8.31013471721993,-1.01e-02
+Table 4,21,Poonch-G1,Iron (mg/100g),9.9,9.909019581983392,-9.02e-03
+Table 4,22,Poonch-G2,Iron (mg/100g),9.9,9.911351523505461,-1.14e-02
+Table 4,23,Poonch-G3,Iron (mg/100g),10.1,10.087924187598322,1.21e-02
+Table 4,24,Poonch-G4,Iron (mg/100g),10.2,10.231045712925061,-3.10e-02
+Table 4,25,Poonch-G5,Iron (mg/100g),9,8.985161436468907,1.48e-02
+Table 4,26,Poonch-G6,Iron (mg/100g),9,8.95470051353032,4.53e-02
+Table 4,27,Poonch-G7,Iron (mg/100g),9.9,9.874715054797003,2.53e-02
+Table 4,28,Poonch-G8,Iron (mg/100g),9.4,9.414888185411073,-1.49e-02
+Table 4,29,Poonch-G9,Iron (mg/100g),9.6,9.576097319498881,2.39e-02
+Table 4,30,Poonch-G10,Iron (mg/100g),9.9,9.866957275251913,3.30e-02
+Table 4,31,Poonch-G11,Iron (mg/100g),10.2,10.159016559634455,4.10e-02
+Table 4,32,Poonch-G12,Iron (mg/100g),8.4,8.44778498623976,-4.78e-02
+Table 4,33,Poonch-G13,Iron (mg/100g),8.6,8.564307153183826,3.57e-02
+Table 4,34,Poonch-G14,Iron (mg/100g),7.7,7.691344013506694,8.66e-03
+Table 4,35,Poonch-G15,Iron (mg/100g),9.2,9.19266843708814,7.33e-03
+Table 4,36,Rajouri-G1,Iron (mg/100g),7.5,7.5114210487699005,-1.14e-02
+Table 4,37,Rajouri-G2,Iron (mg/100g),8.8,8.843353856210626,-4.34e-02
+Table 4,38,Rajouri-G3,Iron (mg/100g),9.1,9.082198367593488,1.78e-02
+Table 4,39,Rajouri-G4,Iron (mg/100g),8.3,8.288277881597683,1.17e-02
+Table 4,40,Rajouri-G5,Iron (mg/100g),9.2,9.231583107763933,-3.16e-02
+Table 4,41,Rajouri-G6,Iron (mg/100g),7.5,7.494550774811054,5.45e-03
+Table 4,42,Rajouri-G7,Iron (mg/100g),7.5,7.515779385122565,-1.58e-02
+Table 4,43,Rajouri-G8,Iron (mg/100g),10,9.95006173804494,4.99e-02
+Table 4,44,Rajouri-G9,Iron (mg/100g),8.5,8.516590988374915,-1.66e-02
+Table 4,45,Rajouri-G10,Iron (mg/100g),7.8,7.7938875892208435,6.11e-03
+Table 4,46,Rajouri-G11,Iron (mg/100g),9,9.018954106169893,-1.90e-02
+Table 4,47,Rajouri-G12,Iron (mg/100g),9.8,9.786980014605694,1.30e-02
+Table 4,48,Rajouri-G13,Iron (mg/100g),8.1,8.069045185240213,3.10e-02
+Table 4,49,Rajouri-G14,Iron (mg/100g),9.3,9.330960475038902,-3.10e-02
+Table 4,50,Rajouri-G15,Iron (mg/100g),7.7,7.664577141480681,3.54e-02
+Table 4,1,Ramban-G1,Zinc (mg/100g),3.6,3.6361772048180256,-3.62e-02
+Table 4,2,Ramban-G2,Zinc (mg/100g),4,3.9719482420977035,2.81e-02
+Table 4,3,Ramban-G3,Zinc (mg/100g),4,3.9784445851270744,2.16e-02
+Table 4,4,Ramban-G4,Zinc (mg/100g),4,4.046200931048745,-4.62e-02
+Table 4,5,Ramban-G5,Zinc (mg/100g),4.1,4.108263933605863,-8.26e-03
+Table 4,6,Ramban-G6,Zinc (mg/100g),4.3,4.283096455623774,1.69e-02
+Table 4,7,Ramban-G7,Zinc (mg/100g),4,3.9614102438108367,3.86e-02
+Table 4,8,Ramban-G8,Zinc (mg/100g),3.8,3.8260695310588724,-2.61e-02
+Table 4,9,Ramban-G9,Zinc (mg/100g),4.2,4.156630336338092,4.34e-02
+Table 4,10,Ramban-G10,Zinc (mg/100g),3.8,3.789582575883452,1.04e-02
+Table 4,11,Ramban-G11,Zinc (mg/100g),3.9,3.9072799944939454,-7.28e-03
+Table 4,12,Ramban-G12,Zinc (mg/100g),3.7,3.654919466939586,4.51e-02
+Table 4,13,Ramban-G13,Zinc (mg/100g),3.6,3.6177455203908204,-1.77e-02
+Table 4,14,Ramban-G14,Zinc (mg/100g),4.3,4.273853890274547,2.61e-02
+Table 4,15,Ramban-G15,Zinc (mg/100g),4.2,4.185186084358544,1.48e-02
+Table 4,16,Ramban-G16,Zinc (mg/100g),4.1,4.087181944265589,1.28e-02
+Table 4,17,Ramban-G17,Zinc (mg/100g),3.9,3.8862670610899888,1.37e-02
+Table 4,18,Ramban-G18,Zinc (mg/100g),3.7,3.721306024049592,-2.13e-02
+Table 4,19,Ramban-G19,Zinc (mg/100g),3.7,3.7095059298697604,-9.51e-03
+Table 4,20,Ramban-G20,Zinc (mg/100g),3.8,3.7751700287152166,2.48e-02
+Table 4,21,Poonch-G1,Zinc (mg/100g),4,3.984458665294284,1.55e-02
+Table 4,22,Poonch-G2,Zinc (mg/100g),4.1,4.100217145890044,-2.17e-04
+Table 4,23,Poonch-G3,Zinc (mg/100g),4.1,4.062138163702412,3.79e-02
+Table 4,24,Poonch-G4,Zinc (mg/100g),3.8,3.79595372786216,4.05e-03
+Table 4,25,Poonch-G5,Zinc (mg/100g),4.3,4.268405696464236,3.16e-02
+Table 4,26,Poonch-G6,Zinc (mg/100g),4.1,4.116527841687038,-1.65e-02
+Table 4,27,Poonch-G7,Zinc (mg/100g),4,3.9880478367579806,1.20e-02
+Table 4,28,Poonch-G8,Zinc (mg/100g),4,4.028204522364047,-2.82e-02
+Table 4,29,Poonch-G9,Zinc (mg/100g),3.9,3.893720043699453,6.28e-03
+Table 4,30,Poonch-G10,Zinc (mg/100g),3.8,3.7734116926508103,2.66e-02
+Table 4,31,Poonch-G11,Zinc (mg/100g),3.8,3.849180875055883,-4.92e-02
+Table 4,32,Poonch-G12,Zinc (mg/100g),4.1,4.130492277325058,-3.05e-02
+Table 4,33,Poonch-G13,Zinc (mg/100g),3.6,3.610075442040829,-1.01e-02
+Table 4,34,Poonch-G14,Zinc (mg/100g),3.7,3.6812508483548414,1.87e-02
+Table 4,35,Poonch-G15,Zinc (mg/100g),3.6,3.632201849415227,-3.22e-02
+Table 4,36,Rajouri-G1,Zinc (mg/100g),3.6,3.628510161623279,-2.85e-02
+Table 4,37,Rajouri-G2,Zinc (mg/100g),4.2,4.198822408807705,1.18e-03
+Table 4,38,Rajouri-G3,Zinc (mg/100g),4.1,4.092560501566016,7.44e-03
+Table 4,39,Rajouri-G4,Zinc (mg/100g),3.9,3.9319216803611274,-3.19e-02
+Table 4,40,Rajouri-G5,Zinc (mg/100g),3.7,3.668483912455701,3.15e-02
+Table 4,41,Rajouri-G6,Zinc (mg/100g),3.9,3.9441311125817826,-4.41e-02
+Table 4,42,Rajouri-G7,Zinc (mg/100g),3.9,3.931430239546396,-3.14e-02
+Table 4,43,Rajouri-G8,Zinc (mg/100g),3.7,3.7212413089370107,-2.12e-02
+Table 4,44,Rajouri-G9,Zinc (mg/100g),3.9,3.903696154466581,-3.70e-03
+Table 4,45,Rajouri-G10,Zinc (mg/100g),3.9,3.8789533140781614,2.10e-02
+Table 4,46,Rajouri-G11,Zinc (mg/100g),4,4.031095068636551,-3.11e-02
+Table 4,47,Rajouri-G12,Zinc (mg/100g),4,4.044565555607351,-4.46e-02
+Table 4,48,Rajouri-G13,Zinc (mg/100g),3.6,3.631712806840431,-3.17e-02
+Table 4,49,Rajouri-G14,Zinc (mg/100g),3.9,3.86222883023853,3.78e-02
+Table 4,50,Rajouri-G15,Zinc (mg/100g),4,4.038101940999965,-3.81e-02
+Table 4,1,Ramban-G1,Copper (mg/100g),0.95,0.9515681292900438,-1.57e-03
+Table 4,2,Ramban-G2,Copper (mg/100g),1.13,1.1282449205941611,1.76e-03
+Table 4,3,Ramban-G3,Copper (mg/100g),1.03,1.0293468158094725,6.53e-04
+Table 4,4,Ramban-G4,Copper (mg/100g),0.78,0.7814672135407148,-1.47e-03
+Table 4,5,Ramban-G5,Copper (mg/100g),0.74,0.7352843737002148,4.72e-03
+Table 4,6,Ramban-G6,Copper (mg/100g),1.02,1.0212096391031578,-1.21e-03
+Table 4,7,Ramban-G7,Copper (mg/100g),0.71,0.7132556552708109,-3.26e-03
+Table 4,8,Ramban-G8,Copper (mg/100g),0.99,0.9928877906367316,-2.89e-03
+Table 4,9,Ramban-G9,Copper (mg/100g),1.17,1.1701151207124787,-1.15e-04
+Table 4,10,Ramban-G10,Copper (mg/100g),0.99,0.9877370889379394,2.26e-03
+Table 4,11,Ramban-G11,Copper (mg/100g),0.89,0.8940849631032609,-4.08e-03
+Table 4,12,Ramban-G12,Copper (mg/100g),1.02,1.0216441092211765,-1.64e-03
+Table 4,13,Ramban-G13,Copper (mg/100g),0.93,0.9291264452457583,8.74e-04
+Table 4,14,Ramban-G14,Copper (mg/100g),0.97,0.9728083946579674,-2.81e-03
+Table 4,15,Ramban-G15,Copper (mg/100g),1.17,1.1707324043882625,-7.32e-04
+Table 4,16,Ramban-G16,Copper (mg/100g),0.89,0.893051318900387,-3.05e-03
+Table 4,17,Ramban-G17,Copper (mg/100g),1.18,1.1805952819119572,-5.95e-04
+Table 4,18,Ramban-G18,Copper (mg/100g),1.15,1.1526753209780318,-2.68e-03
+Table 4,19,Ramban-G19,Copper (mg/100g),0.8,0.7978955673946482,2.10e-03
+Table 4,20,Ramban-G20,Copper (mg/100g),0.73,0.7346806504375827,-4.68e-03
+Table 4,21,Poonch-G1,Copper (mg/100g),0.75,0.7503890006887133,-3.89e-04
+Table 4,22,Poonch-G2,Copper (mg/100g),0.71,0.7091109128257749,8.89e-04
+Table 4,23,Poonch-G3,Copper (mg/100g),0.75,0.7472214803779642,2.78e-03
+Table 4,24,Poonch-G4,Copper (mg/100g),1.04,1.0415033867081784,-1.50e-03
+Table 4,25,Poonch-G5,Copper (mg/100g),0.74,0.7355943242301144,4.41e-03
+Table 4,26,Poonch-G6,Copper (mg/100g),0.86,0.8594878151468806,5.12e-04
+Table 4,27,Poonch-G7,Copper (mg/100g),1.12,1.1224376554847273,-2.44e-03
+Table 4,28,Poonch-G8,Copper (mg/100g),0.71,0.7116359678679129,-1.64e-03
+Table 4,29,Poonch-G9,Copper (mg/100g),1.11,1.1072342412944678,2.77e-03
+Table 4,30,Poonch-G10,Copper (mg/100g),0.84,0.8409273873866999,-9.27e-04
+Table 4,31,Poonch-G11,Copper (mg/100g),0.76,0.7590824138108281,9.18e-04
+Table 4,32,Poonch-G12,Copper (mg/100g),1.05,1.0483685826820752,1.63e-03
+Table 4,33,Poonch-G13,Copper (mg/100g),1.01,1.014471423389942,-4.47e-03
+Table 4,34,Poonch-G14,Copper (mg/100g),1.14,1.1387360067635264,1.26e-03
+Table 4,35,Poonch-G15,Copper (mg/100g),1.07,1.067535521901943,2.46e-03
+Table 4,36,Rajouri-G1,Copper (mg/100g),1.1,1.1017404651924243,-1.74e-03
+Table 4,37,Rajouri-G2,Copper (mg/100g),0.84,0.8410172862856532,-1.02e-03
+Table 4,38,Rajouri-G3,Copper (mg/100g),0.79,0.7887197718898613,1.28e-03
+Table 4,39,Rajouri-G4,Copper (mg/100g),1.08,1.075307375820429,4.69e-03
+Table 4,40,Rajouri-G5,Copper (mg/100g),1.1,1.103417369633632,-3.42e-03
+Table 4,41,Rajouri-G6,Copper (mg/100g),1.2,1.1952525710003366,4.75e-03
+Table 4,42,Rajouri-G7,Copper (mg/100g),0.91,0.9063088384557132,3.69e-03
+Table 4,43,Rajouri-G8,Copper (mg/100g),0.89,0.8860090428963916,3.99e-03
+Table 4,44,Rajouri-G9,Copper (mg/100g),1.09,1.0882064803709983,1.79e-03
+Table 4,45,Rajouri-G10,Copper (mg/100g),0.87,0.8704017701265089,-4.02e-04
+Table 4,46,Rajouri-G11,Copper (mg/100g),1.17,1.1653786628017824,4.62e-03
+Table 4,47,Rajouri-G12,Copper (mg/100g),1.13,1.1292063759215059,7.94e-04
+Table 4,48,Rajouri-G13,Copper (mg/100g),0.91,0.9144970136875091,-4.50e-03
+Table 4,49,Rajouri-G14,Copper (mg/100g),1.08,1.0754355338957486,4.56e-03
+Table 4,50,Rajouri-G15,Copper (mg/100g),1.08,1.077271437042341,2.73e-03
+Table 4,1,Ramban-G1,Manganese (mg/100g),0.38,0.3824990950687461,-2.50e-03
+Table 4,2,Ramban-G2,Manganese (mg/100g),1.02,1.0220423253436535,-2.04e-03
+Table 4,3,Ramban-G3,Manganese (mg/100g),0.7,0.7042018979582858,-4.20e-03
+Table 4,4,Ramban-G4,Manganese (mg/100g),0.96,0.9611659728861934,-1.17e-03
+Table 4,5,Ramban-G5,Manganese (mg/100g),0.56,0.5560396808244894,3.96e-03
+Table 4,6,Ramban-G6,Manganese (mg/100g),1.02,1.0164185827969605,3.58e-03
+Table 4,7,Ramban-G7,Manganese (mg/100g),0.61,0.6113613429873306,-1.36e-03
+Table 4,8,Ramban-G8,Manganese (mg/100g),0.31,0.3086701211842387,1.33e-03
+Table 4,9,Ramban-G9,Manganese (mg/100g),1.02,1.024305581135411,-4.31e-03
+Table 4,10,Ramban-G10,Manganese (mg/100g),0.37,0.37302934142890687,-3.03e-03
+Table 4,11,Ramban-G11,Manganese (mg/100g),0.56,0.5554509100723319,4.55e-03
+Table 4,12,Ramban-G12,Manganese (mg/100g),1.06,1.060049573640644,-4.96e-05
+Table 4,13,Ramban-G13,Manganese (mg/100g),1.06,1.0604857175500448,-4.86e-04
+Table 4,14,Ramban-G14,Manganese (mg/100g),0.76,0.7587503104986288,1.25e-03
+Table 4,15,Ramban-G15,Manganese (mg/100g),0.81,0.8054697697358395,4.53e-03
+Table 4,16,Ramban-G16,Manganese (mg/100g),0.66,0.6587564175826559,1.24e-03
+Table 4,17,Ramban-G17,Manganese (mg/100g),0.53,0.5345686173584516,-4.57e-03
+Table 4,18,Ramban-G18,Manganese (mg/100g),0.56,0.5629316362959328,-2.93e-03
+Table 4,19,Ramban-G19,Manganese (mg/100g),0.84,0.8380147648616307,1.99e-03
+Table 4,20,Ramban-G20,Manganese (mg/100g),0.9,0.901899623550144,-1.90e-03
+Table 4,21,Poonch-G1,Manganese (mg/100g),0.93,0.9332632349806789,-3.26e-03
+Table 4,22,Poonch-G2,Manganese (mg/100g),0.93,0.9316945142356432,-1.69e-03
+Table 4,23,Poonch-G3,Manganese (mg/100g),0.37,0.3729648824389523,-2.96e-03
+Table 4,24,Poonch-G4,Manganese (mg/100g),0.7,0.6955362437620651,4.46e-03
+Table 4,25,Poonch-G5,Manganese (mg/100g),0.35,0.34604700801331545,3.95e-03
+Table 4,26,Poonch-G6,Manganese (mg/100g),0.74,0.7396231058589884,3.77e-04
+Table 4,27,Poonch-G7,Manganese (mg/100g),0.65,0.6532244010987016,-3.22e-03
+Table 4,28,Poonch-G8,Manganese (mg/100g),1.01,1.01016334620664,-1.63e-04
+Table 4,29,Poonch-G9,Manganese (mg/100g),0.58,0.580732010041663,-7.32e-04
+Table 4,30,Poonch-G10,Manganese (mg/100g),0.39,0.3936536131420847,-3.65e-03
+Table 4,31,Poonch-G11,Manganese (mg/100g),0.41,0.4143933456422687,-4.39e-03
+Table 4,32,Poonch-G12,Manganese (mg/100g),0.91,0.9092085053739778,7.91e-04
+Table 4,33,Poonch-G13,Manganese (mg/100g),0.79,0.7945744506530088,-4.57e-03
+Table 4,34,Poonch-G14,Manganese (mg/100g),0.38,0.3808981408982322,-8.98e-04
+Table 4,35,Poonch-G15,Manganese (mg/100g),0.37,0.36728544489199794,2.71e-03
+Table 4,36,Rajouri-G1,Manganese (mg/100g),0.86,0.860775305167296,-7.75e-04
+Table 4,37,Rajouri-G2,Manganese (mg/100g),0.36,0.3582104050913548,1.79e-03
+Table 4,38,Rajouri-G3,Manganese (mg/100g),0.96,0.9574880474322851,2.51e-03
+Table 4,39,Rajouri-G4,Manganese (mg/100g),0.86,0.8649937817251969,-4.99e-03
+Table 4,40,Rajouri-G5,Manganese (mg/100g),0.37,0.3650790245135198,4.92e-03
+Table 4,41,Rajouri-G6,Manganese (mg/100g),0.37,0.3678701712681535,2.13e-03
+Table 4,42,Rajouri-G7,Manganese (mg/100g),1.09,1.0893116628009405,6.88e-04
+Table 4,43,Rajouri-G8,Manganese (mg/100g),0.6,0.5994166366048963,5.83e-04
+Table 4,44,Rajouri-G9,Manganese (mg/100g),0.6,0.5965137176535127,3.49e-03
+Table 4,45,Rajouri-G10,Manganese (mg/100g),0.95,0.9502396538060021,-2.40e-04
+Table 4,46,Rajouri-G11,Manganese (mg/100g),1.06,1.057798861907087,2.20e-03
+Table 4,47,Rajouri-G12,Manganese (mg/100g),1.09,1.0888008510582967,1.20e-03
+Table 4,48,Rajouri-G13,Manganese (mg/100g),0.9,0.9027025482071533,-2.70e-03
+Table 4,49,Rajouri-G14,Manganese (mg/100g),0.6,0.6010076684247326,-1.01e-03
+Table 4,50,Rajouri-G15,Manganese (mg/100g),0.37,0.366800573358935,3.20e-03
